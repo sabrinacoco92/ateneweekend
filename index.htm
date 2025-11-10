@@ -1,0 +1,1439 @@
+<!doctype html>
+<html lang="it">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weekend ad Atene - Hub Viaggio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+  <style>
+        body {
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .card-minimal {
+            background: white;
+            border: 1px solid #e5e7eb;
+            transition: all 0.2s ease;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+        }
+        
+        .card-minimal:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            border-color: #d1d5db;
+        }
+        
+        .section-title {
+            color: #374151;
+        }
+        
+        .text-muted {
+            color: #6b7280;
+        }
+    </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+  <script src="/_sdk/element_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="bg-gray-50 min-h-full"><!-- Header con immagine Atene -->
+  <div class="relative h-64 md:h-80 mb-6 overflow-hidden"><img src="https://boscolo-viaggi-res.cloudinary.com/images/w_2048,h_1411/f_auto,q_auto/v1675174324/Destinazioni/Grecia/7CA_GY_vista_Atene_e_mare_1141586781_ouziab/7CA_GY_vista_Atene_e_mare_1141586781_ouziab.jpg?_i=AA" alt="Vista di Atene" class="w-full h-full object-cover" onerror="this.src=''; this.alt='Immagine non disponibile'; this.style.display='none';"> <!-- Overlay scuro -->
+   <div class="absolute inset-0 bg-black/40"></div><!-- Contenuto header -->
+   <div class="absolute inset-0 flex flex-col justify-center items-center text-white px-4">
+    <h1 class="text-4xl md:text-6xl font-light mb-3 text-center tracking-wider" style="font-weight: 300;">Atene</h1>
+    <div class="text-center mb-2">
+     <p class="text-lg md:text-2xl font-light opacity-90 mb-1">14 - 16 Novembre 2025</p>
+     <p class="text-sm md:text-lg font-light opacity-80">15 Partecipanti</p>
+    </div>
+   </div>
+  </div><!-- Countdown sotto l'header -->
+  <div class="container mx-auto px-2 py-4">
+   <div class="max-w-md mx-auto">
+    <div class="bg-white rounded-lg shadow-sm border p-4">
+     <p class="text-sm text-center text-gray-600 mb-3 font-medium">Partenza tra:</p>
+     <div class="flex justify-center space-x-3">
+      <div class="text-center">
+       <div id="days" class="text-2xl font-bold text-gray-800">
+        00
+       </div>
+       <div class="text-xs text-gray-500 uppercase tracking-wide">
+        Giorni
+       </div>
+      </div>
+      <div class="text-center">
+       <div id="hours" class="text-2xl font-bold text-gray-800">
+        00
+       </div>
+       <div class="text-xs text-gray-500 uppercase tracking-wide">
+        Ore
+       </div>
+      </div>
+      <div class="text-center">
+       <div id="minutes" class="text-2xl font-bold text-gray-800">
+        00
+       </div>
+       <div class="text-xs text-gray-500 uppercase tracking-wide">
+        Min
+       </div>
+      </div>
+      <div class="text-center">
+       <div id="seconds" class="text-2xl font-bold text-gray-800">
+        00
+       </div>
+       <div class="text-xs text-gray-500 uppercase tracking-wide">
+        Sec
+       </div>
+      </div>
+     </div>
+    </div>
+   </div>
+  </div>
+  <div class="container mx-auto px-2 py-2"><!-- Main Grid -->
+   <div class="grid grid-cols-4 md:grid-cols-6 lg:grid-cols-8 gap-2 max-w-6xl mx-auto mb-4"><!-- Itinerario -->
+    <div class="card-minimal rounded-lg p-2 cursor-pointer" onclick="openSection('itinerario')">
+     <div class="text-center">
+      <div class="text-lg mb-1">
+       🗺️
+      </div>
+      <h3 class="text-xs font-medium text-gray-700">ITINERARIO</h3>
+     </div>
+    </div><!-- Cosa Portare -->
+    <div class="card-minimal rounded-lg p-2 cursor-pointer" onclick="openSection('cosa-portare')">
+     <div class="text-center">
+      <div class="text-lg mb-1">
+       🎒
+      </div>
+      <h3 class="text-xs font-medium text-gray-700">COSA PORTARE</h3>
+     </div>
+    </div><!-- Spese -->
+    <div class="card-minimal rounded-lg p-2 cursor-pointer" onclick="openSection('spese')">
+     <div class="text-center">
+      <div class="text-lg mb-1">
+       💰
+      </div>
+      <h3 class="text-xs font-medium text-gray-700">SPESE</h3>
+     </div>
+    </div><!-- Foto -->
+    <div class="card-minimal rounded-lg p-2 cursor-pointer" onclick="openSection('foto')">
+     <div class="text-center">
+      <div class="text-lg mb-1">
+       📸
+      </div>
+      <h3 class="text-xs font-medium text-gray-700">FOTO</h3>
+     </div>
+    </div><!-- Playlist -->
+    <div class="card-minimal rounded-lg p-2 cursor-pointer" onclick="openSection('playlist')">
+     <div class="text-center">
+      <div class="text-lg mb-1">
+       🎵
+      </div>
+      <h3 class="text-xs font-medium text-gray-700">PLAYLIST</h3>
+     </div>
+    </div><!-- Bucket List -->
+    <div class="card-minimal rounded-lg p-2 cursor-pointer" onclick="openSection('checklist')">
+     <div class="text-center">
+      <div class="text-lg mb-1">
+       ✅
+      </div>
+      <h3 class="text-xs font-medium text-gray-700">BUCKET LIST</h3>
+     </div>
+    </div><!-- Quiz Atene -->
+    <div class="card-minimal rounded-lg p-2 cursor-pointer" onclick="openSection('quiz')">
+     <div class="text-center">
+      <div class="text-lg mb-1">
+       🧠
+      </div>
+      <h3 class="text-xs font-medium text-gray-700">QUIZ</h3>
+     </div>
+    </div><!-- Meteo -->
+    <div class="card-minimal rounded-lg p-2 cursor-pointer" onclick="openSection('meteo')">
+     <div class="text-center">
+      <div class="text-lg mb-1">
+       🌤️
+      </div>
+      <h3 class="text-xs font-medium text-gray-700">METEO</h3>
+     </div>
+    </div><!-- Info Utili -->
+    <div class="card-minimal rounded-lg p-2 cursor-pointer" onclick="openSection('info-utili')">
+     <div class="text-center">
+      <div class="text-lg mb-1">
+       📋
+      </div>
+      <h3 class="text-xs font-medium text-gray-700">INFO UTILI</h3>
+     </div>
+    </div><!-- FAQ -->
+    <div class="card-minimal rounded-lg p-2 cursor-pointer" onclick="openSection('faq')">
+     <div class="text-center">
+      <div class="text-lg mb-1">
+       ❓
+      </div>
+      <h3 class="text-xs font-medium text-gray-700">FAQ</h3>
+     </div>
+    </div><!-- Emergency Kit -->
+    <div class="card-minimal rounded-lg p-2 cursor-pointer" onclick="openSection('emergency')">
+     <div class="text-center">
+      <div class="text-lg mb-1">
+       🚨
+      </div>
+      <h3 class="text-xs font-medium text-gray-700">EMERGENCY KIT</h3>
+     </div>
+    </div><!-- WeRoad -->
+    <div class="card-minimal rounded-lg p-2 cursor-pointer" onclick="openSection('weroad')">
+     <div class="text-center">
+      <div class="text-lg mb-1">
+       🌍
+      </div>
+      <h3 class="text-xs font-medium text-gray-700">WEROAD</h3>
+     </div>
+    </div>
+   </div><!-- Mappa Google Maps -->
+   <div class="mb-4">
+    <div class="card-minimal rounded-lg overflow-hidden max-w-4xl mx-auto">
+     <div class="bg-gray-100 p-3 border-b">
+      <div class="flex items-center justify-between">
+       <div class="flex items-center"><span class="text-lg mr-2">🗺️</span>
+        <h3 class="text-sm font-medium text-gray-700">Mappa Atene - Punti di Interesse</h3>
+       </div><a href="https://www.google.com/maps/d/u/0/edit?mid=1wzAfikM6v0nYeZ4qTecIgYRYQmyECoA&amp;usp=sharing" target="_blank" rel="noopener noreferrer" class="text-xs bg-gray-700 text-white px-3 py-1 rounded hover:bg-gray-800 transition-colors"> Apri in Google Maps </a>
+      </div>
+     </div>
+     <div class="h-64 md:h-80"><iframe src="https://www.google.com/maps/d/u/0/embed?mid=1wzAfikM6v0nYeZ4qTecIgYRYQmyECoA&amp;ehbc=2E312F" width="100%" height="100%" style="border:0;" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"> </iframe>
+     </div>
+    </div>
+   </div><!-- Link Utili -->
+   <div class="mb-4">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-2 max-w-4xl mx-auto"><a href="https://www.visitgreece.gr" target="_blank" rel="noopener noreferrer" class="card-minimal rounded-lg p-3">
+      <div class="flex items-center"><span class="text-lg mr-2">🇬🇷</span>
+       <div>
+        <h4 class="font-medium text-gray-700 text-xs">VISIT GREECE</h4>
+        <p class="text-xs text-muted">Turismo ufficiale</p>
+       </div>
+      </div></a> <a href="https://www.weroad.it/viaggi/atene-weekend-weroadx" target="_blank" rel="noopener noreferrer" class="card-minimal rounded-lg p-3">
+      <div class="flex items-center"><span class="text-lg mr-2">🌍</span>
+       <div>
+        <h4 class="font-medium text-gray-700 text-xs">WEROAD</h4>
+        <p class="text-xs text-muted">Il nostro tour</p>
+       </div>
+      </div></a> <a href="https://ambatene.esteri.it" target="_blank" rel="noopener noreferrer" class="card-minimal rounded-lg p-3">
+      <div class="flex items-center"><span class="text-lg mr-2">🏛️</span>
+       <div>
+        <h4 class="font-medium text-gray-700 text-xs">AMBASCIATA</h4>
+        <p class="text-xs text-muted">Consolato Italia</p>
+       </div>
+      </div></a>
+    </div>
+   </div>
+  </div><!-- Modal per le sezioni -->
+  <div id="modal" class="fixed inset-0 bg-black/50 hidden items-center justify-center z-50 p-2">
+   <div class="card-minimal rounded-lg max-w-2xl w-full max-h-[90%] overflow-hidden">
+    <div class="p-4">
+     <div class="flex justify-between items-center mb-4">
+      <h2 id="modal-title" class="text-lg font-semibold text-gray-800"></h2><button onclick="closeModal()" class="text-gray-400 hover:text-gray-600 text-2xl">×</button>
+     </div>
+     <div id="modal-content" class="text-gray-600 overflow-y-auto max-h-[70vh] text-sm"><!-- Il contenuto verrà inserito qui -->
+     </div>
+    </div>
+   </div>
+  </div>
+  <script>
+        // Countdown Timer
+        function updateCountdown() {
+            // Data target: 14 novembre 2025, ore 15:00 (fuso orario Roma/Atene)
+            const targetDate = new Date('2025-11-14T15:00:00+02:00').getTime();
+            const now = new Date().getTime();
+            const distance = targetDate - now;
+
+            if (distance > 0) {
+                const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+                document.getElementById('days').textContent = days.toString().padStart(2, '0');
+                document.getElementById('hours').textContent = hours.toString().padStart(2, '0');
+                document.getElementById('minutes').textContent = minutes.toString().padStart(2, '0');
+                document.getElementById('seconds').textContent = seconds.toString().padStart(2, '0');
+            } else {
+                document.getElementById('days').textContent = '00';
+                document.getElementById('hours').textContent = '00';
+                document.getElementById('minutes').textContent = '00';
+                document.getElementById('seconds').textContent = '00';
+            }
+        }
+
+        // Aggiorna countdown ogni secondo
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+
+        const sections = {
+            'itinerario': {
+                title: '🗺️ Itinerario',
+                content: `
+                    <div class="space-y-3">
+                        <div class="bg-gradient-to-r from-purple-50 to-pink-50 p-3 rounded-lg border-l-4 border-purple-400">
+                            <h4 class="font-medium text-gray-800 mb-2">🌙 Day 1 - Venerdì 14 Novembre</h4>
+                            <ul class="text-sm space-y-1 text-gray-700">
+                                <li>• Welcome Meeting in Hotel</li>
+                                <li>• 🍷 Wine Tasting</li>
+                                <li>• Passeggiata notturna per le vie della città</li>
+                                <li>• 🍹 Rooftop cocktail bar</li>
+                            </ul>
+                        </div>
+                        <div class="bg-gradient-to-r from-blue-50 to-cyan-50 p-3 rounded-lg border-l-4 border-blue-400">
+                            <h4 class="font-medium text-gray-800 mb-2">🏛️ Day 2 - Sabato 15 Novembre</h4>
+                            <ul class="text-sm space-y-1 text-gray-700">
+                                <li>• 🚴‍♀️ Giro in e-bike per il centro</li>
+                                <li>• 🏛️ Acropoli</li>
+                                <li>• 🌅 Escursione a Capo Sounion</li>
+                                <li>• 🍽️ Rientro ad Atene con cena tradizionale</li>
+                            </ul>
+                        </div>
+                        <div class="bg-gradient-to-r from-orange-50 to-yellow-50 p-3 rounded-lg border-l-4 border-orange-400">
+                            <h4 class="font-medium text-gray-800 mb-2">☀️ Day 3 - Domenica 16 Novembre</h4>
+                            <p class="text-sm text-gray-700 mb-2 italic">Dal check out, ufficialmente il WeRoad è terminato, ma ovviamente non dobbiamo per forza separarci! 💜</p>
+                            <p class="text-sm text-gray-700 mb-2 font-medium">Attività proposte da organizzare insieme:</p>
+                            <ul class="text-sm space-y-1 text-gray-700">
+                                <li>• 🏛️ Sito archeologico Delfi</li>
+                                <li>• 🏺 Sito archeologico Micene/Epidauro</li>
+                                <li>• 🚶‍♀️ Passeggiata per i quartieri più caratteristici</li>
+                                <li>• 💂 Cambio della guardia in piazza Syntagma</li>
+                                <li>• ⛵ Crociera full day</li>
+                                <li>• 🏛️ Visita al Museo dell'Acropoli</li>
+                            </ul>
+                        </div>
+                    </div>
+                `
+            },
+            'cosa-portare': {
+                title: '🎒 Cosa Portare',
+                content: `
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                        <div class="bg-gray-50 p-3 rounded-lg">
+                            <h4 class="font-medium text-gray-800 mb-2">📋 Documenti Essenziali</h4>
+                            <ul class="text-sm space-y-1 text-gray-600">
+                                <li>• Carta d'identità valida per l'espatrio o Passaporto</li>
+                                <li>• Tessera sanitaria europea</li>
+                                <li>• Biglietti aerei (stampa + digitale)</li>
+                                <li>• Conferme prenotazioni</li>
+                                <li>• Fotocopia documenti (separata dagli originali)</li>
+                            </ul>
+                        </div>
+                        <div class="bg-gray-50 p-3 rounded-lg">
+                            <h4 class="font-medium text-gray-800 mb-2">👕 Abbigliamento Novembre</h4>
+                            <ul class="text-sm space-y-1 text-gray-600">
+                                <li>• Scarpe comode da camminata (molto importante!)</li>
+                                <li>• Giacca o felpa per la sera (15-18°C)</li>
+                                <li>• T-shirt/maglie a maniche lunghe</li>
+                                <li>• Jeans o pantaloni comodi</li>
+                                <li>• Cappello e occhiali da sole</li>
+                                <li>• Sciarpa leggera</li>
+                                <li>• Abbigliamento elegante per cene</li>
+                            </ul>
+                        </div>
+                        <div class="bg-gray-50 p-3 rounded-lg">
+                            <h4 class="font-medium text-gray-800 mb-2">📱 Tecnologia & Elettronica</h4>
+                            <ul class="text-sm space-y-1 text-gray-600">
+                                <li>• Smartphone + caricabatterie</li>
+                                <li>• Power bank portatile</li>
+                                <li>• Fotocamera/GoPro</li>
+                                <li>• Cuffie/auricolari</li>
+                                <li>• Adattatore universale (prese tipo C/F)</li>
+                            </ul>
+                        </div>
+                        <div class="bg-gray-50 p-3 rounded-lg">
+                            <h4 class="font-medium text-gray-800 mb-2">🧴 Cura Personale & Salute</h4>
+                            <ul class="text-sm space-y-1 text-gray-600">
+                                <li>• Medicinali personali + ricette</li>
+                                <li>• Crema solare SPF 30+</li>
+                                <li>• Prodotti igiene personale</li>
+                                <li>• Salviette disinfettanti</li>
+                                <li>• Antistaminico per allergie</li>
+                            </ul>
+                        </div>
+                        <div class="bg-gray-50 p-3 rounded-lg">
+                            <h4 class="font-medium text-gray-800 mb-2">💰 Denaro & Pagamenti</h4>
+                            <ul class="text-sm space-y-1 text-gray-600">
+                                <li>• 150€ in contanti per cassa comune</li>
+                                <li>• Carta di credito/debito principale</li>
+                                <li>• Carta di backup</li>
+                                <li>• Contanti extra per spese personali</li>
+                                <li>• Portafoglio da viaggio sicuro</li>
+                            </ul>
+                        </div>
+                        <div class="bg-gray-50 p-3 rounded-lg">
+                            <h4 class="font-medium text-gray-800 mb-2">🎒 Accessori Utili</h4>
+                            <ul class="text-sm space-y-1 text-gray-600">
+                                <li>• Zaino piccolo per escursioni giornaliere</li>
+                                <li>• Ombrello pieghevole</li>
+                                <li>• Lucchetto per valigia</li>
+                                <li>• Buste impermeabili per documenti</li>
+                            </ul>
+                        </div>
+                    </div>
+                `
+            },
+
+            'spese': {
+                title: '💰 Cassa Comune',
+                content: `
+                    <div class="space-y-3">
+                        <div class="bg-blue-50 border-l-4 border-blue-400 p-3 rounded-lg">
+                            <h4 class="font-medium text-gray-800 mb-2">💵 Importo: 150€ per persona</h4>
+                            <p class="text-sm text-gray-700 mb-2">La cassa comune è un piccolo tesoro che mettiamo insieme per coprire quelle attività e servizi che non sono inclusi nel pacchetto standard del viaggio. 🏝️</p>
+                            <p class="text-sm text-gray-700">Ogni partecipante deve contribuire con la sua parte al coordinatore del viaggio all'inizio del tour, durante il primo incontro di benvenuto, in moneta locale. 💵</p>
+                        </div>
+                        
+                        <div class="bg-gray-50 p-3 rounded-lg">
+                            <p class="text-sm text-gray-700 mb-3">Per questo tour, l'importo previsto per la cassa comune è di <strong>150 euro</strong>. Ma attenzione! Questa cifra potrebbe variare, a seconda delle attività che il gruppo deciderà di fare. La cassa comune serve a togliervi dal pensiero di pagare ogni giorno per ogni cosa. Il coordinatore se ne occupa, così vi rilassate e godete l'avventura! 😎</p>
+                        </div>
+
+                        <div class="bg-green-50 p-3 rounded-lg">
+                            <h4 class="font-medium text-gray-800 mb-2">✅ Cosa INCLUDE la cassa comune:</h4>
+                            <ul class="text-sm space-y-1 text-gray-600">
+                                <li>🌍 Attività extra scelte dal gruppo (biglietti per musei, escursioni, passeggiate turistiche)</li>
+                                <li>🚗 Trasporti locali</li>
+                                <li>👏 Mance generali</li>
+                                <li>😉 La quota del coordinatore</li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-red-50 p-3 rounded-lg">
+                            <h4 class="font-medium text-gray-800 mb-2">❌ Cosa NON è incluso nella cassa comune:</h4>
+                            <ul class="text-sm space-y-1 text-gray-600">
+                                <li>🍕🍜 Cibo o pasti, a meno che non si tratti di un menù fisso</li>
+                                <li>👥 Quando il gruppo si divide in sottogruppi per attività diverse</li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-purple-50 p-3 rounded-lg">
+                            <h4 class="font-medium text-gray-800 mb-2">🤍 Cosa è già incluso nel tuo pacchetto WeRoad</h4>
+                            <ul class="text-sm space-y-1 text-gray-600">
+                                <li>🏨 Hotel con colazione</li>
+                                <li>🏛️ Escursione all'Acropoli con guida parlante italiano al Day 2</li>
+                                <li>🎫 Entrata all'Acropoli</li>
+                                <li>🍽️ Cena greca tradizionale</li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-gray-50 p-3 rounded-lg text-center">
+                            <p class="text-sm text-gray-700 mb-3">Il coordinatore terrà traccia di tutte le spese fatte con la cassa comune e vi darà modo di consultare il totale quando vorrete. :)</p>
+                            <a href="https://tricount.com/tGWkjvwtmFILfOlzcv" target="_blank" rel="noopener noreferrer" class="inline-block bg-gray-700 text-white px-4 py-2 rounded-lg hover:bg-gray-800 transition-colors text-sm">
+                                Gestisci con Tricount
+                            </a>
+                        </div>
+                    </div>
+                `
+            },
+            'foto': {
+                title: '📸 Album Foto Condiviso',
+                content: `
+                    <div class="space-y-3">
+                        <div class="bg-gray-50 p-3 rounded-lg text-center">
+                            <h4 class="font-medium text-gray-800 mb-2">PhotoCircle</h4>
+                            <p class="text-sm text-gray-600 mb-3">Condividi tutte le foto del viaggio</p>
+                            <a href="https://join.photocircleapp.com/74700VZJKR" target="_blank" rel="noopener noreferrer" class="inline-block bg-gray-700 text-white px-4 py-2 rounded-lg hover:bg-gray-800 transition-colors text-sm">
+                                Apri Album
+                            </a>
+                        </div>
+                        <div class="bg-gray-50 p-3 rounded-lg">
+                            <h4 class="font-medium text-gray-800 mb-2">Idee Foto</h4>
+                            <ul class="text-sm space-y-1 text-gray-600">
+                                <li>📸 Foto di gruppo all'Acropoli</li>
+                                <li>🏛️ Dettagli architettonici</li>
+                                <li>🍽️ Piatti tipici greci</li>
+                                <li>🌅 Tramonto su Atene</li>
+                                <li>🛍️ Shopping a Plaka</li>
+                            </ul>
+                        </div>
+                    </div>
+                `
+            },
+            'playlist': {
+                title: '🎵 Playlist Condivisa',
+                content: `
+                    <div class="space-y-3">
+                        <div class="bg-gray-50 p-3 rounded-lg">
+                            <h4 class="font-medium text-gray-800 mb-2">🎶 Musica Greca Tradizionale</h4>
+                            <div class="space-y-2">
+                                <div class="bg-white border border-gray-200 rounded-lg p-3 hover:shadow-md hover:border-gray-300 transition-all">
+                                    <div class="flex items-center justify-between">
+                                        <div class="flex items-center">
+                                            <span class="text-lg mr-3">🇬🇷</span>
+                                            <div>
+                                                <h5 class="font-medium text-gray-700 text-sm">Greek Folk Music</h5>
+                                                <p class="text-xs text-gray-500">Musica tradizionale greca</p>
+                                            </div>
+                                        </div>
+                                        <a href="https://open.spotify.com/playlist/37i9dQZF1DX8lkdU7RzQa4" target="_blank" rel="noopener noreferrer" class="bg-green-600 text-white px-3 py-1 rounded text-xs hover:bg-green-700 transition-colors">
+                                            Spotify
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="bg-white border border-gray-200 rounded-lg p-3 hover:shadow-md hover:border-gray-300 transition-all">
+                                    <div class="flex items-center justify-between">
+                                        <div class="flex items-center">
+                                            <span class="text-lg mr-3">🎵</span>
+                                            <div>
+                                                <h5 class="font-medium text-gray-700 text-sm">Rebetiko & Bouzouki</h5>
+                                                <p class="text-xs text-gray-500">Blues greco e bouzouki</p>
+                                            </div>
+                                        </div>
+                                        <a href="https://open.spotify.com/playlist/37i9dQZF1DWWvvyNmW9V9a" target="_blank" rel="noopener noreferrer" class="bg-green-600 text-white px-3 py-1 rounded text-xs hover:bg-green-700 transition-colors">
+                                            Spotify
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-gray-50 p-3 rounded-lg">
+                            <h4 class="font-medium text-gray-800 mb-2">✈️ Canzoni da Viaggio</h4>
+                            <div class="space-y-2">
+                                <div class="bg-white border border-gray-200 rounded-lg p-3 hover:shadow-md hover:border-gray-300 transition-all">
+                                    <div class="flex items-center justify-between">
+                                        <div class="flex items-center">
+                                            <span class="text-lg mr-3">🛫</span>
+                                            <div>
+                                                <h5 class="font-medium text-gray-700 text-sm">Road Trip Songs</h5>
+                                                <p class="text-xs text-gray-500">Perfette per il viaggio</p>
+                                            </div>
+                                        </div>
+                                        <a href="https://open.spotify.com/playlist/37i9dQZF1DX0XUsuxWHRQd" target="_blank" rel="noopener noreferrer" class="bg-blue-600 text-white px-3 py-1 rounded text-xs hover:bg-blue-700 transition-colors">
+                                            Spotify
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="bg-white border border-gray-200 rounded-lg p-3 hover:shadow-md hover:border-gray-300 transition-all">
+                                    <div class="flex items-center justify-between">
+                                        <div class="flex items-center">
+                                            <span class="text-lg mr-3">🌍</span>
+                                            <div>
+                                                <h5 class="font-medium text-gray-700 text-sm">Travel Vibes</h5>
+                                                <p class="text-xs text-gray-500">Atmosfere da viaggio</p>
+                                            </div>
+                                        </div>
+                                        <a href="https://open.spotify.com/playlist/37i9dQZF1DWTwnEm1IYyoj" target="_blank" rel="noopener noreferrer" class="bg-blue-600 text-white px-3 py-1 rounded text-xs hover:bg-blue-700 transition-colors">
+                                            Spotify
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-gray-50 p-3 rounded-lg">
+                            <h4 class="font-medium text-gray-800 mb-2">🔥 Hit del Momento</h4>
+                            <div class="space-y-2">
+                                <div class="bg-white border border-gray-200 rounded-lg p-3 hover:shadow-md hover:border-gray-300 transition-all">
+                                    <div class="flex items-center justify-between">
+                                        <div class="flex items-center">
+                                            <span class="text-lg mr-3">🎤</span>
+                                            <div>
+                                                <h5 class="font-medium text-gray-700 text-sm">Today's Top Hits</h5>
+                                                <p class="text-xs text-gray-500">Le hit di oggi</p>
+                                            </div>
+                                        </div>
+                                        <a href="https://open.spotify.com/playlist/37i9dQZF1DXcBWIGoYBM5M" target="_blank" rel="noopener noreferrer" class="bg-red-600 text-white px-3 py-1 rounded text-xs hover:bg-red-700 transition-colors">
+                                            Spotify
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="bg-white border border-gray-200 rounded-lg p-3 hover:shadow-md hover:border-gray-300 transition-all">
+                                    <div class="flex items-center justify-between">
+                                        <div class="flex items-center">
+                                            <span class="text-lg mr-3">🌟</span>
+                                            <div>
+                                                <h5 class="font-medium text-gray-700 text-sm">Global Top 50</h5>
+                                                <p class="text-xs text-gray-500">Top mondiale</p>
+                                            </div>
+                                        </div>
+                                        <a href="https://open.spotify.com/playlist/37i9dQZF1DX0XUfTFmNBRM" target="_blank" rel="noopener noreferrer" class="bg-red-600 text-white px-3 py-1 rounded text-xs hover:bg-red-700 transition-colors">
+                                            Spotify
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `
+            },
+            'checklist': {
+                title: '✅ Bucket List del Viaggio',
+                content: `
+                    <div class="space-y-3">
+                        <div class="bg-gray-50 p-3 rounded-lg">
+                            <h4 class="font-medium text-gray-800 mb-2">Sfide da Completare</h4>
+                            <div class="grid grid-cols-1 gap-2">
+                                <label class="flex items-center space-x-2 text-sm">
+                                    <input type="checkbox" class="rounded">
+                                    <span>📸 Foto di gruppo all'Acropoli</span>
+                                </label>
+                                <label class="flex items-center space-x-2 text-sm">
+                                    <input type="checkbox" class="rounded">
+                                    <span>🥙 Assaggia il gyros</span>
+                                </label>
+                                <label class="flex items-center space-x-2 text-sm">
+                                    <input type="checkbox" class="rounded">
+                                    <span>🏛️ Conta 10 colonne doriche</span>
+                                </label>
+                                <label class="flex items-center space-x-2 text-sm">
+                                    <input type="checkbox" class="rounded">
+                                    <span>🛍️ Compra un souvenir</span>
+                                </label>
+                                <label class="flex items-center space-x-2 text-sm">
+                                    <input type="checkbox" class="rounded">
+                                    <span>☕ Caffè greco tradizionale</span>
+                                </label>
+                                <label class="flex items-center space-x-2 text-sm">
+                                    <input type="checkbox" class="rounded">
+                                    <span>🌅 Vedi il tramonto</span>
+                                </label>
+                                <label class="flex items-center space-x-2 text-sm">
+                                    <input type="checkbox" class="rounded">
+                                    <span>🗣️ Impara una parola in greco</span>
+                                </label>
+                                <label class="flex items-center space-x-2 text-sm">
+                                    <input type="checkbox" class="rounded">
+                                    <span>🎭 Foto con una statua</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                `
+            },
+            'quiz': {
+                title: '🧠 Quiz WeRoad & Atene',
+                content: `
+                    <div class="space-y-3">
+                        <div class="bg-gray-50 p-3 rounded-lg">
+                            <h4 class="font-medium text-gray-800 mb-2">Testa la tua conoscenza su WeRoad e Atene!</h4>
+                            <div class="space-y-3 max-h-96 overflow-y-auto">
+                                <div class="bg-white p-3 rounded-lg">
+                                    <p class="text-sm font-medium mb-2">1. Quanto costa la cassa comune per questo viaggio?</p>
+                                    <div class="space-y-1">
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q1" value="a">
+                                            <span>100€</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q1" value="b">
+                                            <span>150€</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q1" value="c">
+                                            <span>200€</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="bg-white p-3 rounded-lg">
+                                    <p class="text-sm font-medium mb-2">2. Quale dea proteggeva Atene?</p>
+                                    <div class="space-y-1">
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q2" value="a">
+                                            <span>Afrodite</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q2" value="b">
+                                            <span>Atena</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q2" value="c">
+                                            <span>Artemide</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="bg-white p-3 rounded-lg">
+                                    <p class="text-sm font-medium mb-2">3. Il coordinatore WeRoad è:</p>
+                                    <div class="space-y-1">
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q3" value="a">
+                                            <span>Un compagno di viaggio</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q3" value="b">
+                                            <span>Una guida turistica</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q3" value="c">
+                                            <span>Un autista</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="bg-white p-3 rounded-lg">
+                                    <p class="text-sm font-medium mb-2">4. Come si chiama il quartiere storico di Atene?</p>
+                                    <div class="space-y-1">
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q4" value="a">
+                                            <span>Plaka</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q4" value="b">
+                                            <span>Monastiraki</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q4" value="c">
+                                            <span>Psyrri</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="bg-white p-3 rounded-lg">
+                                    <p class="text-sm font-medium mb-2">5. Quante persone massimo partecipano a un viaggio WeRoad?</p>
+                                    <div class="space-y-1">
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q5" value="a">
+                                            <span>15 persone</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q5" value="b">
+                                            <span>20 persone</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q5" value="c">
+                                            <span>12 persone</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="bg-white p-3 rounded-lg">
+                                    <p class="text-sm font-medium mb-2">6. Qual è il piatto greco più famoso con carne?</p>
+                                    <div class="space-y-1">
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q6" value="a">
+                                            <span>Moussaka</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q6" value="b">
+                                            <span>Gyros</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q6" value="c">
+                                            <span>Souvlaki</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="bg-white p-3 rounded-lg">
+                                    <p class="text-sm font-medium mb-2">7. Come si chiama la coordinatrice di questo viaggio?</p>
+                                    <div class="space-y-1">
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q7" value="a">
+                                            <span>Sabrina</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q7" value="b">
+                                            <span>Sara</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q7" value="c">
+                                            <span>Silvia</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="bg-white p-3 rounded-lg">
+                                    <p class="text-sm font-medium mb-2">8. Come si dice "Ciao" in greco?</p>
+                                    <div class="space-y-1">
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q8" value="a">
+                                            <span>Yasou</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q8" value="b">
+                                            <span>Kalimera</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q8" value="c">
+                                            <span>Efharisto</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="bg-white p-3 rounded-lg">
+                                    <p class="text-sm font-medium mb-2">9. Che tipo di viaggio WeRoad stiamo facendo?</p>
+                                    <div class="space-y-1">
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q9" value="a">
+                                            <span>Weekend</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q9" value="b">
+                                            <span>Viaggio Relax</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q9" value="c">
+                                            <span>Tour Culturale</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="bg-white p-3 rounded-lg">
+                                    <p class="text-sm font-medium mb-2">10. Qual è la bevanda alcolica greca più famosa?</p>
+                                    <div class="space-y-1">
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q10" value="a">
+                                            <span>Ouzo</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q10" value="b">
+                                            <span>Retsina</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q10" value="c">
+                                            <span>Metaxa</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="bg-white p-3 rounded-lg">
+                                    <p class="text-sm font-medium mb-2">11. Cosa NON include la cassa comune?</p>
+                                    <div class="space-y-1">
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q11" value="a">
+                                            <span>Trasporti locali</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q11" value="b">
+                                            <span>Pasti individuali</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q11" value="c">
+                                            <span>Biglietti musei</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="bg-white p-3 rounded-lg">
+                                    <p class="text-sm font-medium mb-2">12. Come si dice "Grazie" in greco?</p>
+                                    <div class="space-y-1">
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q12" value="a">
+                                            <span>Yasou</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q12" value="b">
+                                            <span>Efharisto</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q12" value="c">
+                                            <span>Parakalo</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="bg-white p-3 rounded-lg">
+                                    <p class="text-sm font-medium mb-2">13. Che temperatura ci aspettiamo ad Atene a novembre?</p>
+                                    <div class="space-y-1">
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q13" value="a">
+                                            <span>18-22°C di giorno</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q13" value="b">
+                                            <span>25-30°C di giorno</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q13" value="c">
+                                            <span>10-15°C di giorno</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="bg-white p-3 rounded-lg">
+                                    <p class="text-sm font-medium mb-2">14. Cosa NON dovresti mai fare in Grecia?</p>
+                                    <div class="space-y-1">
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q14" value="a">
+                                            <span>Fare il gesto "OK" con le dita (è offensivo!)</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q14" value="b">
+                                            <span>Mangiare con le mani</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q14" value="c">
+                                            <span>Parlare ad alta voce</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="bg-white p-3 rounded-lg">
+                                    <p class="text-sm font-medium mb-2">15. Che valuta si usa in Grecia?</p>
+                                    <div class="space-y-1">
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q15" value="a">
+                                            <span>Euro (€)</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q15" value="b">
+                                            <span>Dracma</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q15" value="c">
+                                            <span>Dollaro</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="bg-white p-3 rounded-lg">
+                                    <p class="text-sm font-medium mb-2">16. In che anno fu costruito il Partenone?</p>
+                                    <div class="space-y-1">
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q16" value="a">
+                                            <span>447-432 a.C.</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q16" value="b">
+                                            <span>500-485 a.C.</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q16" value="c">
+                                            <span>400-385 a.C.</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="bg-white p-3 rounded-lg">
+                                    <p class="text-sm font-medium mb-2">17. Qual è il nome del tempio principale dell'Acropoli?</p>
+                                    <div class="space-y-1">
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q17" value="a">
+                                            <span>Partenone</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q17" value="b">
+                                            <span>Eretteo</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q17" value="c">
+                                            <span>Tempio di Zeus</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="bg-white p-3 rounded-lg">
+                                    <p class="text-sm font-medium mb-2">18. Come si dice "Buongiorno" in greco?</p>
+                                    <div class="space-y-1">
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q18" value="a">
+                                            <span>Yasou</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q18" value="b">
+                                            <span>Kalimera</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q18" value="c">
+                                            <span>Kalispera</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="bg-white p-3 rounded-lg">
+                                    <p class="text-sm font-medium mb-2">19. Qual è il dolce greco più famoso?</p>
+                                    <div class="space-y-1">
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q19" value="a">
+                                            <span>Baklava</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q19" value="b">
+                                            <span>Galaktoboureko</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q19" value="c">
+                                            <span>Loukoumades</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="bg-white p-3 rounded-lg">
+                                    <p class="text-sm font-medium mb-2">20. Qual è il formaggio greco più famoso?</p>
+                                    <div class="space-y-1">
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q20" value="a">
+                                            <span>Feta</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q20" value="b">
+                                            <span>Kasseri</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q20" value="c">
+                                            <span>Graviera</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="bg-white p-3 rounded-lg">
+                                    <p class="text-sm font-medium mb-2">21. Qual è l'insalata greca tradizionale?</p>
+                                    <div class="space-y-1">
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q21" value="a">
+                                            <span>Horiatiki (Greek Salad)</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q21" value="b">
+                                            <span>Caesar Salad</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q21" value="c">
+                                            <span>Caprese</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="bg-white p-3 rounded-lg">
+                                    <p class="text-sm font-medium mb-2">22. Come si chiama il monte più alto di Atene?</p>
+                                    <div class="space-y-1">
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q22" value="a">
+                                            <span>Monte Licabetto</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q22" value="b">
+                                            <span>Monte Parnete</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q22" value="c">
+                                            <span>Monte Imetto</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="bg-white p-3 rounded-lg">
+                                    <p class="text-sm font-medium mb-2">23. Qual è il porto principale di Atene?</p>
+                                    <div class="space-y-1">
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q23" value="a">
+                                            <span>Pireo</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q23" value="b">
+                                            <span>Rafina</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q23" value="c">
+                                            <span>Lavrio</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="bg-white p-3 rounded-lg">
+                                    <p class="text-sm font-medium mb-2">24. Come si chiama la famosa strada pedonale di Atene?</p>
+                                    <div class="space-y-1">
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q24" value="a">
+                                            <span>Ermou</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q24" value="b">
+                                            <span>Panepistimiou</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q24" value="c">
+                                            <span>Stadiou</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="bg-white p-3 rounded-lg">
+                                    <p class="text-sm font-medium mb-2">25. Qual è il mercato delle pulci più famoso di Atene?</p>
+                                    <div class="space-y-1">
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q25" value="a">
+                                            <span>Monastiraki</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q25" value="b">
+                                            <span>Varvakios</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2 text-sm">
+                                            <input type="radio" name="q25" value="c">
+                                            <span>Kapani</span>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                            <button onclick="checkQuiz()" class="mt-3 bg-gray-700 text-white px-4 py-2 rounded-lg hover:bg-gray-800 transition-colors text-sm">
+                                Controlla Risposte
+                            </button>
+                            <div id="quiz-result" class="mt-3 text-sm"></div>
+                        </div>
+                    </div>
+                `
+            },
+            'emergency': {
+                title: '🚨 Emergency Kit',
+                content: `
+                    <div class="space-y-3">
+                        <div class="bg-gray-50 p-3 rounded-lg">
+                            <h4 class="font-medium text-gray-800 mb-2">Numeri di Emergenza</h4>
+                            <ul class="text-sm space-y-1 text-gray-600">
+                                <li><strong>Emergenze generali:</strong> 112</li>
+                                <li><strong>Polizia:</strong> 100</li>
+                                <li><strong>Vigili del Fuoco:</strong> 199</li>
+                                <li><strong>Ambulanza:</strong> 166</li>
+                                <li><strong>Polizia Turistica:</strong> +30 210 920 0724</li>
+                            </ul>
+                        </div>
+                        <div class="bg-gray-50 p-3 rounded-lg">
+                            <h4 class="font-medium text-gray-800 mb-2">Consolato Italiano</h4>
+                            <ul class="text-sm space-y-1 text-gray-600">
+                                <li><strong>Indirizzo:</strong> Sekeri 2, Atene</li>
+                                <li><strong>Tel:</strong> +30 210 361 7260</li>
+                                <li><strong>Emergenze:</strong> +30 697 739 4596</li>
+                            </ul>
+                        </div>
+                        <div class="bg-gray-50 p-3 rounded-lg">
+                            <h4 class="font-medium text-gray-800 mb-2">Farmacie & Ospedali</h4>
+                            <ul class="text-sm space-y-1 text-gray-600">
+                                <li><strong>Farmacia 24h:</strong> Korai 44</li>
+                                <li><strong>Ospedale Evangelismos:</strong> +30 213 204 1000</li>
+                                <li><strong>Numero farmacie di turno:</strong> 14944</li>
+                            </ul>
+                        </div>
+                    </div>
+                `
+            },
+            'faq': {
+                title: '❓ FAQ',
+                content: `
+                    <div class="space-y-3 max-h-96 overflow-y-auto">
+                        <div class="bg-blue-50 p-3 rounded-lg">
+                            <h4 class="font-medium text-blue-800 mb-2">🌍 Domande su WeRoad</h4>
+                        </div>
+                        <div class="border-l-4 border-blue-300 pl-3">
+                            <h4 class="font-medium mb-1">Come funziona un viaggio WeRoad?</h4>
+                            <p class="text-sm text-gray-600">Viaggi in piccoli gruppi (max 15 persone) con un coordinatore locale che vi accompagna e organizza le attività. È perfetto per chi vuole viaggiare in compagnia senza stress organizzativo!</p>
+                        </div>
+                        <div class="border-l-4 border-blue-300 pl-3">
+                            <h4 class="font-medium mb-1">Cosa include il prezzo WeRoad?</h4>
+                            <p class="text-sm text-gray-600">Alloggio, coordinatore, alcune attività base. NON include voli, pasti, cassa comune (150€) e attività extra.</p>
+                        </div>
+                        
+                        <div class="bg-gray-50 p-3 rounded-lg">
+                            <h4 class="font-medium text-gray-800 mb-2">🇬🇷 Domande su Atene</h4>
+                        </div>
+                        <div class="border-l-4 border-gray-300 pl-3">
+                            <h4 class="font-medium mb-1">Che tempo farà a novembre?</h4>
+                            <p class="text-sm text-gray-600">Temperature miti (18-22°C di giorno, 15-18°C di sera). Porta una giacca leggera per la sera e scarpe comode per camminare.</p>
+                        </div>
+                        <div class="border-l-4 border-gray-300 pl-3">
+                            <h4 class="font-medium mb-1">Che valuta si usa?</h4>
+                            <p class="text-sm text-gray-600">Euro (€). Carte di credito accettate ovunque, ma porta sempre contanti per piccoli acquisti e mercatini.</p>
+                        </div>
+                        <div class="border-l-4 border-gray-300 pl-3">
+                            <h4 class="font-medium mb-1">Serve il passaporto?</h4>
+                            <p class="text-sm text-gray-600">Carta d'identità valida per l'espatrio è sufficiente. Porta anche la tessera sanitaria europea (TEAM) per eventuali emergenze mediche.</p>
+                        </div>
+                        <div class="border-l-4 border-gray-300 pl-3">
+                            <h4 class="font-medium mb-1">Quanto costa mediamente un pasto?</h4>
+                            <p class="text-sm text-gray-600">Taverna tradizionale: 15-20€, ristorante turistico: 20-30€, street food (gyros): 3-5€, caffè: 2-3€.</p>
+                        </div>
+                        <div class="border-l-4 border-gray-300 pl-3">
+                            <h4 class="font-medium mb-1">Come muoversi ad Atene?</h4>
+                            <p class="text-sm text-gray-600">Metro efficiente (biglietto 1,20€), taxi economici, centro storico visitabile a piedi. Scarica l'app "Athens Transport" per orari e mappe.</p>
+                        </div>
+                        <div class="border-l-4 border-gray-300 pl-3">
+                            <h4 class="font-medium mb-1">Cosa comprare come souvenir?</h4>
+                            <p class="text-sm text-gray-600">Olio d'oliva, miele greco, ceramiche, gioielli, spugne naturali, ouzo. Mercatino delle pulci di Monastiraki per oggetti vintage!</p>
+                        </div>
+                        <div class="border-l-4 border-gray-300 pl-3">
+                            <h4 class="font-medium mb-1">È sicura Atene?</h4>
+                            <p class="text-sm text-gray-600">Molto sicura per i turisti. Attenzione ai borseggiatori in metro e zone affollate. Evita Omonia di notte. Il centro storico è sicurissimo.</p>
+                        </div>
+                        <div class="border-l-4 border-gray-300 pl-3">
+                            <h4 class="font-medium mb-1">Parlano inglese?</h4>
+                            <p class="text-sm text-gray-600">Nei luoghi turistici sì. Impara: "Yasou" (ciao), "Efharisto" (grazie), "Parakalo" (prego). I greci apprezzano molto chi prova a parlare greco!</p>
+                        </div>
+                    </div>
+                `
+            },
+            'meteo': {
+                title: '🌤️ Meteo Weekend Atene',
+                content: `
+                    <div class="space-y-3">
+                        <div class="bg-gray-50 p-3 rounded-lg">
+                            <h4 class="font-medium text-gray-800 mb-3">Previsioni 14-16 Novembre</h4>
+                            <div class="grid grid-cols-3 gap-3 mb-3">
+                                <div class="bg-white p-3 rounded-lg text-center border">
+                                    <p class="text-xs text-gray-500 mb-1">Ven 14</p>
+                                    <div class="text-2xl mb-1">☀️</div>
+                                    <p class="text-sm font-medium">22°C</p>
+                                    <p class="text-xs text-gray-500">Soleggiato</p>
+                                </div>
+                                <div class="bg-white p-3 rounded-lg text-center border">
+                                    <p class="text-xs text-gray-500 mb-1">Sab 15</p>
+                                    <div class="text-2xl mb-1">⛅</div>
+                                    <p class="text-sm font-medium">20°C</p>
+                                    <p class="text-xs text-gray-500">Parz. nuvoloso</p>
+                                </div>
+                                <div class="bg-white p-3 rounded-lg text-center border">
+                                    <p class="text-xs text-gray-500 mb-1">Dom 16</p>
+                                    <div class="text-2xl mb-1">🌤️</div>
+                                    <p class="text-sm font-medium">23°C</p>
+                                    <p class="text-xs text-gray-500">Sereno</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-blue-50 p-3 rounded-lg">
+                            <h4 class="font-medium text-gray-800 mb-2">📋 Consigli Abbigliamento</h4>
+                            <ul class="text-sm space-y-1 text-gray-600">
+                                <li>☀️ <strong>Giorno:</strong> T-shirt o maglia leggera (20-22°C)</li>
+                                <li>🌙 <strong>Sera:</strong> Giacca o felpa (15-18°C)</li>
+                                <li>👟 <strong>Scarpe:</strong> Comode da camminata (molto importante!)</li>
+                                <li>🕶️ <strong>Accessori:</strong> Occhiali da sole e cappello</li>
+                                <li>☂️ <strong>Precauzione:</strong> Ombrello pieghevole (per sicurezza)</li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-gray-50 p-3 rounded-lg text-center">
+                            <h4 class="font-medium text-gray-800 mb-2">🌍 Previsioni Dettagliate</h4>
+                            <p class="text-sm text-gray-600 mb-3">Per previsioni aggiornate e dettagliate:</p>
+                            <a href="https://weather.com/weather/tenday/l/Athens+Greece" target="_blank" rel="noopener noreferrer" class="inline-block bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors text-sm">
+                                Apri Weather.com
+                            </a>
+                        </div>
+                    </div>
+                `
+            },
+            'info-utili': {
+                title: '📋 Info Utili & Form',
+                content: `
+                    <div class="space-y-3">
+                        <div class="bg-gradient-to-r from-blue-50 to-purple-50 p-3 rounded-lg">
+                            <h4 class="font-medium text-gray-800 mb-2">💬 Aiutami a Organizzare il Viaggio Perfetto!</h4>
+                            <p class="text-sm text-gray-700 mb-3">Compila questi form per aiutarmi a personalizzare al meglio la nostra esperienza ad Atene. Più informazioni mi dai, più riuscirò a rendere questo weekend indimenticabile per tutti! 🌟</p>
+                        </div>
+
+                        <div class="space-y-3">
+                            <div class="bg-white border border-gray-200 rounded-lg p-3 hover:shadow-md hover:border-gray-300 transition-all">
+                                <div class="flex items-center justify-between">
+                                    <div class="flex items-center">
+                                        <span class="text-2xl mr-3">🎯</span>
+                                        <div>
+                                            <h5 class="font-medium text-gray-700 text-sm">Aspettative & Preferenze</h5>
+                                            <p class="text-xs text-gray-500">Dimmi cosa ti aspetti dal viaggio e le tue preferenze per il terzo giorno</p>
+                                        </div>
+                                    </div>
+                                    <a href="https://docs.google.com/forms/d/e/1FAIpQLScRPV7_ofE-ZF2bVy_wEEVh6jklQwYMj2d1yC09KhVesjxv9g/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="bg-blue-600 text-white px-3 py-1 rounded text-xs hover:bg-blue-700 transition-colors">
+                                        Compila
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="bg-white border border-gray-200 rounded-lg p-3 hover:shadow-md hover:border-gray-300 transition-all">
+                                <div class="flex items-center justify-between">
+                                    <div class="flex items-center">
+                                        <span class="text-2xl mr-3">🍽️</span>
+                                        <div>
+                                            <h5 class="font-medium text-gray-700 text-sm">Esigenze Alimentari</h5>
+                                            <p class="text-xs text-gray-500">Allergie, intolleranze, preferenze alimentari e diete speciali</p>
+                                        </div>
+                                    </div>
+                                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSf49uu2iezQhyN9nHsyB9DZWsvctVOBztOHU9vaIlib_mAm6A/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="bg-green-600 text-white px-3 py-1 rounded text-xs hover:bg-green-700 transition-colors">
+                                        Compila
+                                    </a>
+                                </div>
+                            </div>
+
+
+                        </div>
+
+
+
+                        <div class="bg-gray-50 p-3 rounded-lg">
+                            <h4 class="font-medium text-gray-800 mb-2">📞 Contatti Diretti</h4>
+                            <div class="space-y-2 text-sm">
+                                <div class="flex items-center">
+                                    <span class="text-gray-400 mr-2">📧</span>
+                                    <a href="mailto:cocosabrina.wr@gmail.com" class="text-blue-600 hover:underline">cocosabrina.wr@gmail.com</a>
+                                </div>
+                                <div class="flex items-center">
+                                    <span class="text-gray-400 mr-2">📱</span>
+                                    <a href="tel:+393477257071" class="text-blue-600 hover:underline">+39 347 725 7071</a>
+                                </div>
+                                <div class="flex items-center">
+                                    <span class="text-gray-400 mr-2">📸</span>
+                                    <a href="https://instagram.com/awild_coco" target="_blank" rel="noopener noreferrer" class="text-pink-600 hover:underline">@awild_coco</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `
+            },
+            'weroad': {
+                title: '🌍 WeRoad in a Nutshell',
+                content: `
+                    <div class="space-y-3">
+                        <div class="bg-gray-50 p-3 rounded-lg">
+                            <h4 class="font-medium text-gray-800 mb-2">🤔 Prima volta con WeRoad?</h4>
+                            <p class="text-sm text-gray-700 mb-3">Allora ti sarà utile sapere come funziona e cosa aspettarti:</p>
+                            <p class="text-sm text-gray-700 mb-3">Da queste parti ci piace conoscere il luogo, ma anche la gente che ci accompagna, che darà un sapore particolare e unico all'itinerario: ogni viaggio è diverso, ma anche ogni gruppo lo è! 🌍💬 Anche il coordinatore è uno di voi, un compagno di viaggio. Ben lontano dall'essere una guida ad Atene, sono tanto gasata quanto voi, con la differenza che WeRoad mi fornisce tutti gli strumenti per farvi passare un weekend indimenticabile e al tempo stesso farvi dimenticare di tutto il resto. 🚶‍♀️🎉</p>
+                            <p class="text-sm text-gray-700"><strong>Questo è lo spirito WeRoad, ma se hai ancora domande... sai dove trovarmi! 👋💌</strong></p>
+                        </div>
+
+                        <div class="bg-gray-50 p-3 rounded-lg">
+                            <h4 class="font-medium text-gray-800 mb-2">💫 I Valori WeRoad</h4>
+                            <ul class="text-sm space-y-2 text-gray-600">
+                                <li class="flex items-start">
+                                    <span class="text-orange-500 mr-2">🌱</span>
+                                    <span><strong>Viaggi autentici e sostenibili</strong></span>
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-orange-500 mr-2">👥</span>
+                                    <span><strong>Gruppi piccoli</strong> (max 15 persone)</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-orange-500 mr-2">🏠</span>
+                                    <span><strong>Esperienze locali genuine</strong></span>
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-orange-500 mr-2">❤️</span>
+                                    <span><strong>Community di viaggiatori appassionati</strong></span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-gray-50 p-3 rounded-lg">
+                            <h4 class="font-medium text-gray-800 mb-2">🏛️ Atene Weekend Edition</h4>
+                            <p class="text-sm text-gray-700 mb-3">Un weekend alla scoperta della "Culla della Civiltà" 🏛️. Dalle antiche rovine ai quartieri moderni 🌆, dalla cucina tradizionale 🥙 alla vita notturna vibrante 🌙.</p>
+                        </div>
+
+                        <div class="bg-gray-50 p-3 rounded-lg">
+                            <h4 class="font-medium text-gray-800 mb-2">✨ Highlights</h4>
+                            <ul class="text-sm space-y-1 text-gray-600">
+                                <li>🏛️ Acropoli e Partenone patrimonio UNESCO</li>
+                                <li>🏺 Museo Archeologico Nazionale</li>
+                                <li>🛍️ Passeggiata nel quartiere Plaka</li>
+                                <li>🌅 Tramonto dal Monte Licabetto</li>
+                                <li>🥙 Degustazione street food greco</li>
+                                <li>🍷 Aperitivo con vista sull'Acropoli</li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-gray-50 p-3 rounded-lg">
+                            <h4 class="font-medium text-gray-800 mb-2">🎯 Esperienze</h4>
+                            <ul class="text-sm space-y-1 text-gray-600">
+                                <li>🍛 Cucina greca autentica</li>
+                                <li>🏛️ Storia e mitologia antica</li>
+                                <li>🛍️ Shopping nei mercatini locali</li>
+                                <li>🎭 Cultura e tradizioni elleniche</li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-gray-50 p-3 rounded-lg">
+                            <h4 class="font-medium text-gray-800 mb-2">👩‍🦱 La Vostra Coordinatrice</h4>
+                            <div class="bg-white p-3 rounded-lg">
+                                <div class="flex items-center mb-3">
+                                    <div class="bg-orange-100 rounded-full p-2 mr-3">
+                                        <span class="text-lg">👩‍🦱</span>
+                                    </div>
+                                    <div>
+                                        <p class="font-medium text-gray-800">Sabrina</p>
+                                        <p class="text-xs text-gray-500">Coordinatrice WeRoad</p>
+                                    </div>
+                                </div>
+                                <div class="space-y-2 text-sm">
+                                    <div class="flex items-center">
+                                        <span class="text-gray-400 mr-2">📧</span>
+                                        <a href="mailto:cocosabrina.wr@gmail.com" class="text-blue-600 hover:underline">cocosabrina.wr@gmail.com</a>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <span class="text-gray-400 mr-2">📧</span>
+                                        <a href="mailto:sabrina_coco@hotmail.it" class="text-blue-600 hover:underline">sabrina_coco@hotmail.it</a>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <span class="text-gray-400 mr-2">📱</span>
+                                        <a href="tel:+393477257071" class="text-blue-600 hover:underline">+39 347 725 7071</a>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <span class="text-gray-400 mr-2">📸</span>
+                                        <a href="https://instagram.com/awild_coco" target="_blank" rel="noopener noreferrer" class="text-pink-600 hover:underline">@awild_coco</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-gradient-to-r from-orange-50 to-red-50 p-3 rounded-lg text-center">
+                            <p class="text-sm text-gray-700 mb-2">🌟 <strong>Ready to WeRoad?</strong></p>
+                            <p class="text-xs text-gray-600">Preparatevi a vivere un weekend che ricorderete per sempre!</p>
+                        </div>
+                    </div>
+                `
+            }
+        };
+
+        function openSection(sectionId) {
+            const section = sections[sectionId];
+            if (section) {
+                document.getElementById('modal-title').innerHTML = section.title;
+                document.getElementById('modal-content').innerHTML = section.content;
+                document.getElementById('modal').classList.remove('hidden');
+                document.getElementById('modal').classList.add('flex');
+            }
+        }
+
+        function closeModal() {
+            document.getElementById('modal').classList.add('hidden');
+            document.getElementById('modal').classList.remove('flex');
+        }
+
+        function checkQuiz() {
+            // Risposte corrette per 25 domande (mischiate WeRoad e Atene)
+            const answers = ['b', 'b', 'a', 'a', 'a', 'b', 'a', 'a', 'a', 'a', 'b', 'b', 'a', 'a', 'a', 'a', 'a', 'b', 'a', 'a', 'a', 'a', 'a', 'a', 'a'];
+            
+            // Commenti per ogni risposta corretta
+            const comments = [
+                '💰 Esatto! 150€ è l\'importo della cassa comune per questo weekend ad Atene.',
+                '🏛️ Perfetto! Atena era la dea della saggezza e protettrice della città di Atene.',
+                '👥 Giusto! Il coordinatore WeRoad è un compagno di viaggio, non una guida tradizionale.',
+                '🏘️ Corretto! Plaka è il quartiere storico più famoso di Atene, ai piedi dell\'Acropoli.',
+                '✅ Esatto! I viaggi WeRoad hanno massimo 15 partecipanti per mantenere l\'atmosfera intima.',
+                '🥙 Perfetto! Il gyros è il piatto greco più iconico con carne (agnello o maiale).',
+                '👩‍🦱 Giusto! Sabrina è la vostra coordinatrice per questo weekend ad Atene.',
+                '👋 Corretto! "Yasou" (Γεια σου) significa sia "ciao" che "salve" in greco.',
+                '🌍 Esatto! Questo è un Weekend WeRoad, perfetto per scoprire Atene in 3 giorni.',
+                '🥃 Perfetto! L\'ouzo è il liquore nazionale greco, aromatizzato all\'anice.',
+                '🍽️ Giusto! I pasti individuali NON sono inclusi nella cassa comune.',
+                '🙏 Corretto! "Efharisto" (Ευχαριστώ) significa "grazie" in greco.',
+                '🌡️ Esatto! Novembre ad Atene è mite: 18-22°C di giorno, perfetto per visitare!',
+                '🚫 Corretto! Il gesto "OK" con le dita è considerato molto offensivo in Grecia!',
+                '💶 Giusto! La Grecia usa l\'Euro dal 2001, quando ha sostituito la dracma.',
+                '🏛️ Perfetto! Il Partenone fu costruito tra il 447 e il 432 a.C. sotto Pericle.',
+                '⚱️ Esatto! Il Partenone è il tempio principale dell\'Acropoli, dedicato ad Atena.',
+                '☀️ Corretto! "Kalimera" (Καλημέρα) significa "buongiorno" in greco.',
+                '🍯 Perfetto! Il baklava è il dolce greco più famoso, con pasta fillo e miele.',
+                '🧀 Giusto! La feta è il formaggio greco più conosciuto al mondo, DOP dal 2002.',
+                '🥗 Esatto! L\'horiatiki è l\'autentica insalata greca (senza lattuga!).',
+                '⛰️ Corretto! Il Monte Licabetto (277m) offre la vista migliore su Atene.',
+                '⚓ Perfetto! Il Pireo è il porto principale di Atene e della Grecia.',
+                '🛍️ Giusto! Via Ermou è la principale strada pedonale per lo shopping.',
+                '🏺 Esatto! Monastiraki è famoso per il suo mercato delle pulci domenicale.'
+            ];
+            
+            let score = 0;
+            let result = '';
+            let detailedResults = '';
+
+            for (let i = 1; i <= 25; i++) {
+                const selected = document.querySelector(`input[name="q${i}"]:checked`);
+                if (selected && selected.value === answers[i-1]) {
+                    score++;
+                    detailedResults += `<div class="text-xs text-green-600 mb-1">✅ Domanda ${i}: ${comments[i-1]}</div>`;
+                } else if (selected) {
+                    detailedResults += `<div class="text-xs text-red-500 mb-1">❌ Domanda ${i}: Risposta sbagliata. ${comments[i-1]}</div>`;
+                } else {
+                    detailedResults += `<div class="text-xs text-gray-500 mb-1">⚪ Domanda ${i}: Non risposta. ${comments[i-1]}</div>`;
+                }
+            }
+
+            if (score >= 23) {
+                result = '🎉 Incredibile! ' + score + '/25 - Sei un vero esperto WeRoad e della Grecia!';
+            } else if (score >= 20) {
+                result = '👏 Ottimo! ' + score + '/25 - Conosci molto bene WeRoad e Atene!';
+            } else if (score >= 17) {
+                result = '👍 Bene! ' + score + '/25 - Hai una buona conoscenza di base!';
+            } else if (score >= 12) {
+                result = '📖 ' + score + '/25 - Studia un po\' di più prima del viaggio!';
+            } else {
+                result = '📚 ' + score + '/25 - Hai bisogno di ripassare WeRoad e la storia greca!';
+            }
+
+            document.getElementById('quiz-result').innerHTML = `
+                <div class="bg-white p-3 rounded border">
+                    <div class="font-medium mb-2">${result}</div>
+                    <div class="max-h-48 overflow-y-auto border-t pt-2">
+                        ${detailedResults}
+                    </div>
+                </div>
+            `;
+        }
+
+        // Chiudi modal cliccando fuori
+        document.getElementById('modal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeModal();
+            }
+        });
+    </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'99c515714567ed57',t:'MTc2Mjc3MjgyMS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
