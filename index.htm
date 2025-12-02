@@ -3,7 +3,7 @@
  <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Weekend ad Atene - Hub Viaggio</title>
+  <title>Capodanno a Madrid - Hub Viaggio</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
   <style>
@@ -16,12 +16,12 @@
             background: white;
             border: 1px solid #e5e7eb;
             transition: all 0.2s ease;
-            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
         }
         
         .card-minimal:hover {
             transform: translateY(-1px);
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
             border-color: #d1d5db;
         }
         
@@ -37,51 +37,51 @@
   <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
   <script src="/_sdk/element_sdk.js" type="text/javascript"></script>
  </head>
- <body class="bg-gray-50 min-h-full"><!-- Header con immagine Atene -->
-  <div class="relative h-64 md:h-80 mb-6 overflow-hidden"><img src="https://boscolo-viaggi-res.cloudinary.com/images/w_2048,h_1411/f_auto,q_auto/v1675174324/Destinazioni/Grecia/7CA_GY_vista_Atene_e_mare_1141586781_ouziab/7CA_GY_vista_Atene_e_mare_1141586781_ouziab.jpg?_i=AA" alt="Vista di Atene" class="w-full h-full object-cover" onerror="this.src=''; this.alt='Immagine non disponibile'; this.style.display='none';"> <!-- Overlay scuro -->
+ <body class="min-h-full" style="background: linear-gradient(to bottom, #f9fafb, #f3f4f6, #e5e7eb);"><!-- Header con immagine Madrid -->
+  <div class="relative h-64 md:h-80 mb-6 overflow-hidden"><img src="https://www.voyagetips.com/wp-content/uploads/2017/06/Circulo-de-Bellas-Artes.jpg" alt="Vista di Madrid al tramonto" class="w-full h-full object-cover" onerror="this.src=''; this.alt='Immagine non disponibile'; this.style.display='none';"> <!-- Overlay scuro -->
    <div class="absolute inset-0 bg-black/40"></div><!-- Contenuto header -->
    <div class="absolute inset-0 flex flex-col justify-center items-center text-white px-4">
-    <h1 class="text-4xl md:text-6xl font-light mb-3 text-center tracking-wider" style="font-weight: 300;">Atene</h1>
+    <h1 class="text-4xl md:text-6xl font-light mb-3 text-center tracking-wider" style="font-weight: 300;">Madrid</h1>
     <div class="text-center mb-2">
-     <p class="text-lg md:text-2xl font-light opacity-90 mb-1">14 - 16 Novembre 2025</p>
+     <p class="text-lg md:text-2xl font-light opacity-90 mb-1">30 Dicembre - 1 Gennaio</p>
      <p class="text-sm md:text-lg font-light opacity-80">15 Partecipanti</p>
     </div>
    </div>
   </div><!-- Countdown sotto l'header -->
   <div class="container mx-auto px-2 py-4">
    <div class="max-w-md mx-auto">
-    <div class="bg-white rounded-lg shadow-sm border p-4">
-     <p class="text-sm text-center text-gray-600 mb-3 font-medium">Partenza tra:</p>
+    <div class="bg-white rounded-lg shadow-sm border border-gray-200 p-4">
+     <p class="text-sm text-center text-gray-700 mb-3 font-medium">Partenza tra:</p>
      <div class="flex justify-center space-x-3">
       <div class="text-center">
-       <div id="days" class="text-2xl font-bold text-gray-800">
+       <div id="days" class="text-2xl font-bold text-gray-900">
         00
        </div>
-       <div class="text-xs text-gray-500 uppercase tracking-wide">
+       <div class="text-xs text-gray-600 uppercase tracking-wide">
         Giorni
        </div>
       </div>
       <div class="text-center">
-       <div id="hours" class="text-2xl font-bold text-gray-800">
+       <div id="hours" class="text-2xl font-bold text-gray-900">
         00
        </div>
-       <div class="text-xs text-gray-500 uppercase tracking-wide">
+       <div class="text-xs text-gray-600 uppercase tracking-wide">
         Ore
        </div>
       </div>
       <div class="text-center">
-       <div id="minutes" class="text-2xl font-bold text-gray-800">
+       <div id="minutes" class="text-2xl font-bold text-gray-900">
         00
        </div>
-       <div class="text-xs text-gray-500 uppercase tracking-wide">
+       <div class="text-xs text-gray-600 uppercase tracking-wide">
         Min
        </div>
       </div>
       <div class="text-center">
-       <div id="seconds" class="text-2xl font-bold text-gray-800">
+       <div id="seconds" class="text-2xl font-bold text-gray-900">
         00
        </div>
-       <div class="text-xs text-gray-500 uppercase tracking-wide">
+       <div class="text-xs text-gray-600 uppercase tracking-wide">
         Sec
        </div>
       </div>
@@ -190,35 +190,35 @@
    </div><!-- Mappa Google Maps -->
    <div class="mb-4">
     <div class="card-minimal rounded-lg overflow-hidden max-w-4xl mx-auto">
-     <div class="bg-gray-100 p-3 border-b">
+     <div class="bg-gray-50 p-3 border-b border-gray-200">
       <div class="flex items-center justify-between">
        <div class="flex items-center"><span class="text-lg mr-2">🗺️</span>
-        <h3 class="text-sm font-medium text-gray-700">Mappa Atene - Punti di Interesse</h3>
-       </div><a href="https://www.google.com/maps/d/u/0/edit?mid=1wzAfikM6v0nYeZ4qTecIgYRYQmyECoA&amp;usp=sharing" target="_blank" rel="noopener noreferrer" class="text-xs bg-gray-700 text-white px-3 py-1 rounded hover:bg-gray-800 transition-colors"> Apri in Google Maps </a>
+        <h3 class="text-sm font-medium text-gray-700">Mappa Madrid - Punti di Interesse</h3>
+       </div><a href="https://www.google.com/maps/place/Madrid,+Spagna/@40.4167047,-3.7035825,12z" target="_blank" rel="noopener noreferrer" class="text-xs bg-gray-700 text-white px-3 py-1 rounded hover:bg-gray-800 transition-colors"> Apri in Google Maps </a>
       </div>
      </div>
-     <div class="h-64 md:h-80"><iframe src="https://www.google.com/maps/d/u/0/embed?mid=1wzAfikM6v0nYeZ4qTecIgYRYQmyECoA&amp;ehbc=2E312F" width="100%" height="100%" style="border:0;" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"> </iframe>
+     <div class="h-64 md:h-80"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.15830869428!2d-3.819315484407011!3d40.43765779473284!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd422997800a3c81%3A0xc436dec1618c2269!2sMadrid%2C%20Spagna!5e0!3m2!1sit!2sit!4v1234567890123!5m2!1sit!2sit" width="100%" height="100%" style="border:0;" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"> </iframe>
      </div>
     </div>
    </div><!-- Link Utili -->
    <div class="mb-4">
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-2 max-w-4xl mx-auto"><a href="https://www.visitgreece.gr" target="_blank" rel="noopener noreferrer" class="card-minimal rounded-lg p-3">
-      <div class="flex items-center"><span class="text-lg mr-2">🇬🇷</span>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-2 max-w-4xl mx-auto"><a href="https://www.esmadrid.com" target="_blank" rel="noopener noreferrer" class="card-minimal rounded-lg p-3">
+      <div class="flex items-center"><span class="text-lg mr-2">🇪🇸</span>
        <div>
-        <h4 class="font-medium text-gray-700 text-xs">VISIT GREECE</h4>
-        <p class="text-xs text-muted">Turismo ufficiale</p>
+        <h4 class="font-medium text-gray-700 text-xs">ESMADRID</h4>
+        <p class="text-xs text-gray-500">Turismo ufficiale</p>
        </div>
-      </div></a> <a href="https://www.weroad.it/viaggi/atene-weekend-weroadx" target="_blank" rel="noopener noreferrer" class="card-minimal rounded-lg p-3">
+      </div></a> <a href="https://www.weroad.it" target="_blank" rel="noopener noreferrer" class="card-minimal rounded-lg p-3">
       <div class="flex items-center"><span class="text-lg mr-2">🌍</span>
        <div>
         <h4 class="font-medium text-gray-700 text-xs">WEROAD</h4>
-        <p class="text-xs text-muted">Il nostro tour</p>
+        <p class="text-xs text-gray-500">Il nostro tour</p>
        </div>
-      </div></a> <a href="https://ambatene.esteri.it" target="_blank" rel="noopener noreferrer" class="card-minimal rounded-lg p-3">
+      </div></a> <a href="https://consmadrid.esteri.it" target="_blank" rel="noopener noreferrer" class="card-minimal rounded-lg p-3">
       <div class="flex items-center"><span class="text-lg mr-2">🏛️</span>
        <div>
-        <h4 class="font-medium text-gray-700 text-xs">AMBASCIATA</h4>
-        <p class="text-xs text-muted">Consolato Italia</p>
+        <h4 class="font-medium text-gray-700 text-xs">CONSOLATO</h4>
+        <p class="text-xs text-gray-500">Consolato Italia</p>
        </div>
       </div></a>
     </div>
@@ -228,7 +228,7 @@
    <div class="card-minimal rounded-lg max-w-2xl w-full max-h-[90%] overflow-hidden">
     <div class="p-4">
      <div class="flex justify-between items-center mb-4">
-      <h2 id="modal-title" class="text-lg font-semibold text-gray-800"></h2><button onclick="closeModal()" class="text-gray-400 hover:text-gray-600 text-2xl">×</button>
+      <h2 id="modal-title" class="text-lg font-semibold text-gray-900"></h2><button onclick="closeModal()" class="text-gray-400 hover:text-gray-600 text-2xl">×</button>
      </div>
      <div id="modal-content" class="text-gray-600 overflow-y-auto max-h-[70vh] text-sm"><!-- Il contenuto verrà inserito qui -->
      </div>
@@ -238,8 +238,8 @@
   <script>
         // Countdown Timer
         function updateCountdown() {
-            // Data target: 14 novembre 2025, ore 15:00 (fuso orario Roma/Atene)
-            const targetDate = new Date('2025-11-14T15:00:00+02:00').getTime();
+            // Data target: 30 dicembre 2024, ore 15:00 (fuso orario Madrid)
+            const targetDate = new Date('2024-12-30T15:00:00+01:00').getTime();
             const now = new Date().getTime();
             const distance = targetDate - now;
 
@@ -271,34 +271,37 @@
                 content: `
                     <div class="space-y-3">
                         <div class="bg-gradient-to-r from-purple-50 to-pink-50 p-3 rounded-lg border-l-4 border-purple-400">
-                            <h4 class="font-medium text-gray-800 mb-2">🌙 Day 1 - Venerdì 14 Novembre</h4>
+                            <h4 class="font-medium text-gray-800 mb-2">🌙 Day 1 - Lunedì 30 Dicembre</h4>
                             <ul class="text-sm space-y-1 text-gray-700">
                                 <li>• Welcome Meeting in Hotel</li>
-                                <li>• 🍷 Wine Tasting</li>
-                                <li>• Passeggiata notturna per le vie della città</li>
-                                <li>• 🍹 Rooftop cocktail bar</li>
+                                <li>• 🚶‍♀️ Tour a piedi del centro storico</li>
+                                <li>• 🏛️ Plaza Mayor e Puerta del Sol</li>
+                                <li>• 🍷 Aperitivo e tapas tradizionali</li>
+                                <li>• 🌃 Vita notturna madrilena</li>
                             </ul>
                         </div>
                         <div class="bg-gradient-to-r from-blue-50 to-cyan-50 p-3 rounded-lg border-l-4 border-blue-400">
-                            <h4 class="font-medium text-gray-800 mb-2">🏛️ Day 2 - Sabato 15 Novembre</h4>
+                            <h4 class="font-medium text-gray-800 mb-2">🎨 Day 2 - Martedì 31 Dicembre - CAPODANNO!</h4>
                             <ul class="text-sm space-y-1 text-gray-700">
-                                <li>• 🚴‍♀️ Giro in e-bike per il centro</li>
-                                <li>• 🏛️ Acropoli</li>
-                                <li>• 🌅 Escursione a Capo Sounion</li>
-                                <li>• 🍽️ Rientro ad Atene con cena tradizionale</li>
+                                <li>• 🖼️ Museo del Prado o Reina Sofia</li>
+                                <li>• ������ Palazzo Reale</li>
+                                <li>• 🛍️ Shopping e relax</li>
+                                <li>• 🍇 Preparazione per la mezzanotte (12 chicchi d'uva!)</li>
+                                <li>• 🎉 CAPODANNO in Puerta del Sol!</li>
+                                <li>• 🥂 Festa fino all'alba</li>
                             </ul>
                         </div>
                         <div class="bg-gradient-to-r from-orange-50 to-yellow-50 p-3 rounded-lg border-l-4 border-orange-400">
-                            <h4 class="font-medium text-gray-800 mb-2">☀️ Day 3 - Domenica 16 Novembre</h4>
-                            <p class="text-sm text-gray-700 mb-2 italic">Dal check out, ufficialmente il WeRoad è terminato, ma ovviamente non dobbiamo per forza separarci! 💜</p>
-                            <p class="text-sm text-gray-700 mb-2 font-medium">Attività proposte da organizzare insieme:</p>
+                            <h4 class="font-medium text-gray-800 mb-2">☀️ Day 3 - Mercoledì 1 Gennaio - Capodanno</h4>
+                            <p class="text-sm text-gray-700 mb-2 italic">Buon Anno! Iniziamo il 2025 con calma... o forse no! 🎊</p>
+                            <p class="text-sm text-gray-700 mb-2 font-medium">Attività proposte (a seconda di come ci sentiamo!):</p>
                             <ul class="text-sm space-y-1 text-gray-700">
-                                <li>• 🏛️ Sito archeologico Delfi</li>
-                                <li>• 🏺 Sito archeologico Micene/Epidauro</li>
-                                <li>• 🚶‍♀️ Passeggiata per i quartieri più caratteristici</li>
-                                <li>• 💂 Cambio della guardia in piazza Syntagma</li>
-                                <li>• ⛵ Crociera full day</li>
-                                <li>• 🏛️ Visita al Museo dell'Acropoli</li>
+                                <li>• 😴 Recupero energie con brunch rilassante</li>
+                                <li>• 🌳 Passeggiata nel Parco del Retiro</li>
+                                <li>• 🛍️ Gran Via e shopping</li>
+                                <li>• ☕ Chocolate con churros da San Ginés</li>
+                                <li>• 🎭 Quartiere La Latina o Malasaña</li>
+                                <li>• 🍽️ Ultima cena tutti insieme</li>
                             </ul>
                         </div>
                     </div>
@@ -311,7 +314,7 @@
                         <div class="bg-gray-50 p-3 rounded-lg">
                             <h4 class="font-medium text-gray-800 mb-2">📋 Documenti Essenziali</h4>
                             <ul class="text-sm space-y-1 text-gray-600">
-                                <li>• Carta d'identità valida per l'espatrio o Passaporto</li>
+                                <li>�� Carta d'identità valida per l'espatrio o Passaporto</li>
                                 <li>• Tessera sanitaria europea</li>
                                 <li>• Biglietti aerei (stampa + digitale)</li>
                                 <li>• Conferme prenotazioni</li>
@@ -319,23 +322,23 @@
                             </ul>
                         </div>
                         <div class="bg-gray-50 p-3 rounded-lg">
-                            <h4 class="font-medium text-gray-800 mb-2">👕 Abbigliamento Novembre</h4>
+                            <h4 class="font-medium text-gray-800 mb-2">👗 Abbigliamento Dicembre/Gennaio</h4>
                             <ul class="text-sm space-y-1 text-gray-600">
                                 <li>• Scarpe comode da camminata (molto importante!)</li>
-                                <li>• Giacca o felpa per la sera (15-18°C)</li>
-                                <li>• T-shirt/maglie a maniche lunghe</li>
-                                <li>• Jeans o pantaloni comodi</li>
-                                <li>• Cappello e occhiali da sole</li>
-                                <li>• Sciarpa leggera</li>
-                                <li>• Abbigliamento elegante per cene</li>
+                                <li>• Cappotto o giacca pesante (5-10°C di giorno)</li>
+                                <li>• Maglioni e felpe calde</li>
+                                <li>• Jeans o pantaloni lunghi</li>
+                                <li>• Sciarpa, cappello e guanti</li>
+                                <li>• 🎉 OUTFIT DA CAPODANNO elegante e festoso!</li>
+                                <li>• Scarpe comode ma eleganti per la festa</li>
                             </ul>
                         </div>
                         <div class="bg-gray-50 p-3 rounded-lg">
                             <h4 class="font-medium text-gray-800 mb-2">📱 Tecnologia & Elettronica</h4>
                             <ul class="text-sm space-y-1 text-gray-600">
                                 <li>• Smartphone + caricabatterie</li>
-                                <li>• Power bank portatile</li>
-                                <li>• Fotocamera/GoPro</li>
+                                <li>• Power bank portatile (fondamentale per capodanno!)</li>
+                                <li>• Fotocamera/GoPro per i festeggiamenti</li>
                                 <li>• Cuffie/auricolari</li>
                                 <li>• Adattatore universale (prese tipo C/F)</li>
                             </ul>
@@ -344,10 +347,10 @@
                             <h4 class="font-medium text-gray-800 mb-2">🧴 Cura Personale & Salute</h4>
                             <ul class="text-sm space-y-1 text-gray-600">
                                 <li>• Medicinali personali + ricette</li>
-                                <li>• Crema solare SPF 30+</li>
+                                <li>• Crema idratante (aria secca)</li>
                                 <li>• Prodotti igiene personale</li>
                                 <li>• Salviette disinfettanti</li>
-                                <li>• Antistaminico per allergie</li>
+                                <li>• Aspirina per il post-capodanno 😅</li>
                             </ul>
                         </div>
                         <div class="bg-gray-50 p-3 rounded-lg">
@@ -356,17 +359,17 @@
                                 <li>• 150€ in contanti per cassa comune</li>
                                 <li>• Carta di credito/debito principale</li>
                                 <li>• Carta di backup</li>
-                                <li>• Contanti extra per spese personali</li>
+                                <li>• Contanti extra (capodanno costa!)</li>
                                 <li>• Portafoglio da viaggio sicuro</li>
                             </ul>
                         </div>
-                        <div class="bg-gray-50 p-3 rounded-lg">
-                            <h4 class="font-medium text-gray-800 mb-2">🎒 Accessori Utili</h4>
-                            <ul class="text-sm space-y-1 text-gray-600">
-                                <li>• Zaino piccolo per escursioni giornaliere</li>
-                                <li>• Ombrello pieghevole</li>
-                                <li>• Lucchetto per valigia</li>
-                                <li>• Buste impermeabili per documenti</li>
+                        <div class="bg-red-50 p-3 rounded-lg border-2 border-red-300">
+                            <h4 class="font-medium text-red-800 mb-2">🎊 ESSENZIALI CAPODANNO</h4>
+                            <ul class="text-sm space-y-1 text-red-700">
+                                <li>• 🍇 12 chicchi d'uva (tradizione spagnola!)</li>
+                                <li>• 🎉 Coriandoli e festoni</li>
+                                <li>• 📸 Spazio nella memoria del telefono</li>
+                                <li>• 😄 Buon umore e spirito festoso!</li>
                             </ul>
                         </div>
                     </div>
@@ -409,9 +412,9 @@
                             <h4 class="font-medium text-gray-800 mb-2">🤍 Cosa è già incluso nel tuo pacchetto WeRoad</h4>
                             <ul class="text-sm space-y-1 text-gray-600">
                                 <li>🏨 Hotel con colazione</li>
-                                <li>🏛️ Escursione all'Acropoli con guida parlante italiano al Day 2</li>
-                                <li>🎫 Entrata all'Acropoli</li>
-                                <li>🍽️ Cena greca tradizionale</li>
+                                <li>🚶‍♀️ Tour guidato del centro storico</li>
+                                <li>🎉 Accesso ai festeggiamenti di Capodanno</li>
+                                <li>🍷 Aperitivo di benvenuto</li>
                             </ul>
                         </div>
 
@@ -425,12 +428,12 @@
                 `
             },
             'foto': {
-                title: '📸 Album Foto Condiviso',
+                title: '��� Album Foto Condiviso',
                 content: `
                     <div class="space-y-3">
                         <div class="bg-gray-50 p-3 rounded-lg text-center">
                             <h4 class="font-medium text-gray-800 mb-2">PhotoCircle</h4>
-                            <p class="text-sm text-gray-600 mb-3">Condividi tutte le foto del viaggio</p>
+                            <p class="text-sm text-gray-600 mb-3">Condividi tutte le foto del Capodanno a Madrid!</p>
                             <a href="https://join.photocircleapp.com/74700VZJKR" target="_blank" rel="noopener noreferrer" class="inline-block bg-gray-700 text-white px-4 py-2 rounded-lg hover:bg-gray-800 transition-colors text-sm">
                                 Apri Album
                             </a>
@@ -438,11 +441,12 @@
                         <div class="bg-gray-50 p-3 rounded-lg">
                             <h4 class="font-medium text-gray-800 mb-2">Idee Foto</h4>
                             <ul class="text-sm space-y-1 text-gray-600">
-                                <li>📸 Foto di gruppo all'Acropoli</li>
-                                <li>🏛️ Dettagli architettonici</li>
-                                <li>🍽️ Piatti tipici greci</li>
-                                <li>🌅 Tramonto su Atene</li>
-                                <li>🛍️ Shopping a Plaka</li>
+                                <li>📸 Foto di gruppo in Puerta del Sol</li>
+                                <li>🎉 Mezzanotte e i 12 chicchi d'uva</li>
+                                <li>🏰 Palazzo Reale</li>
+                                <li>🍷 Tapas e sangria</li>
+                                <li>🎊 Festeggiamenti di strada</li>
+                                <li>🌃 Madrid by night illuminata</li>
                             </ul>
                         </div>
                     </div>
@@ -453,18 +457,18 @@
                 content: `
                     <div class="space-y-3">
                         <div class="bg-gray-50 p-3 rounded-lg">
-                            <h4 class="font-medium text-gray-800 mb-2">🎶 Musica Greca Tradizionale</h4>
+                            <h4 class="font-medium text-gray-800 mb-2">🎶 Musica Spagnola</h4>
                             <div class="space-y-2">
                                 <div class="bg-white border border-gray-200 rounded-lg p-3 hover:shadow-md hover:border-gray-300 transition-all">
                                     <div class="flex items-center justify-between">
                                         <div class="flex items-center">
-                                            <span class="text-lg mr-3">🇬🇷</span>
+                                            <span class="text-lg mr-3">🇪🇸</span>
                                             <div>
-                                                <h5 class="font-medium text-gray-700 text-sm">Greek Folk Music</h5>
-                                                <p class="text-xs text-gray-500">Musica tradizionale greca</p>
+                                                <h5 class="font-medium text-gray-700 text-sm">Spanish Hits</h5>
+                                                <p class="text-xs text-gray-500">Le migliori hit spagnole</p>
                                             </div>
                                         </div>
-                                        <a href="https://open.spotify.com/playlist/37i9dQZF1DX8lkdU7RzQa4" target="_blank" rel="noopener noreferrer" class="bg-green-600 text-white px-3 py-1 rounded text-xs hover:bg-green-700 transition-colors">
+                                        <a href="https://open.spotify.com/playlist/37i9dQZF1DX8cH7oPLPu5p" target="_blank" rel="noopener noreferrer" class="bg-green-600 text-white px-3 py-1 rounded text-xs hover:bg-green-700 transition-colors">
                                             Spotify
                                         </a>
                                     </div>
@@ -472,13 +476,13 @@
                                 <div class="bg-white border border-gray-200 rounded-lg p-3 hover:shadow-md hover:border-gray-300 transition-all">
                                     <div class="flex items-center justify-between">
                                         <div class="flex items-center">
-                                            <span class="text-lg mr-3">🎵</span>
+                                            <span class="text-lg mr-3">💃</span>
                                             <div>
-                                                <h5 class="font-medium text-gray-700 text-sm">Rebetiko & Bouzouki</h5>
-                                                <p class="text-xs text-gray-500">Blues greco e bouzouki</p>
+                                                <h5 class="font-medium text-gray-700 text-sm">Flamenco & Rumba</h5>
+                                                <p class="text-xs text-gray-500">Ritmi spagnoli tradizionali</p>
                                             </div>
                                         </div>
-                                        <a href="https://open.spotify.com/playlist/37i9dQZF1DWWvvyNmW9V9a" target="_blank" rel="noopener noreferrer" class="bg-green-600 text-white px-3 py-1 rounded text-xs hover:bg-green-700 transition-colors">
+                                        <a href="https://open.spotify.com/playlist/37i9dQZF1DWYxp9cWxWzKP" target="_blank" rel="noopener noreferrer" class="bg-green-600 text-white px-3 py-1 rounded text-xs hover:bg-green-700 transition-colors">
                                             Spotify
                                         </a>
                                     </div>
@@ -519,7 +523,7 @@
                             </div>
                         </div>
                         <div class="bg-gray-50 p-3 rounded-lg">
-                            <h4 class="font-medium text-gray-800 mb-2">🔥 Hit del Momento</h4>
+                            <h4 class="font-medium text-gray-800 mb-2">🎉 Party Capodanno</h4>
                             <div class="space-y-2">
                                 <div class="bg-white border border-gray-200 rounded-lg p-3 hover:shadow-md hover:border-gray-300 transition-all">
                                     <div class="flex items-center justify-between">
@@ -563,35 +567,43 @@
                             <div class="grid grid-cols-1 gap-2">
                                 <label class="flex items-center space-x-2 text-sm">
                                     <input type="checkbox" class="rounded">
-                                    <span>📸 Foto di gruppo all'Acropoli</span>
+                                    <span>📸 Foto di gruppo in Puerta del Sol</span>
                                 </label>
                                 <label class="flex items-center space-x-2 text-sm">
                                     <input type="checkbox" class="rounded">
-                                    <span>🥙 Assaggia il gyros</span>
+                                    <span>🍇 Mangia i 12 chicchi d'uva a mezzanotte</span>
                                 </label>
                                 <label class="flex items-center space-x-2 text-sm">
                                     <input type="checkbox" class="rounded">
-                                    <span>🏛️ Conta 10 colonne doriche</span>
+                                    <span>🥘 Assaggia le tapas tipiche</span>
                                 </label>
                                 <label class="flex items-center space-x-2 text-sm">
                                     <input type="checkbox" class="rounded">
-                                    <span>🛍️ Compra un souvenir</span>
+                                    <span>🍫 Churros con chocolate da San Ginés</span>
                                 </label>
                                 <label class="flex items-center space-x-2 text-sm">
                                     <input type="checkbox" class="rounded">
-                                    <span>☕ Caffè greco tradizionale</span>
+                                    <span>🏰 Visita il Palazzo Reale</span>
                                 </label>
                                 <label class="flex items-center space-x-2 text-sm">
                                     <input type="checkbox" class="rounded">
-                                    <span>🌅 Vedi il tramonto</span>
+                                    <span>🎉 Balla fino all'alba a Capodanno</span>
                                 </label>
                                 <label class="flex items-center space-x-2 text-sm">
                                     <input type="checkbox" class="rounded">
-                                    <span>🗣️ Impara una parola in greco</span>
+                                    <span>🗣️ Impara a dire "¡Feliz Año Nuevo!"</span>
                                 </label>
                                 <label class="flex items-center space-x-2 text-sm">
                                     <input type="checkbox" class="rounded">
-                                    <span>🎭 Foto con una statua</span>
+                                    <span>🖼️ Visita il Museo del Prado</span>
+                                </label>
+                                <label class="flex items-center space-x-2 text-sm">
+                                    <input type="checkbox" class="rounded">
+                                    <span>🛍️ Shopping sulla Gran Via</span>
+                                </label>
+                                <label class="flex items-center space-x-2 text-sm">
+                                    <input type="checkbox" class="rounded">
+                                    <span>��� Passeggia nel Parco del Retiro</span>
                                 </label>
                             </div>
                         </div>
@@ -599,11 +611,11 @@
                 `
             },
             'quiz': {
-                title: '🧠 Quiz WeRoad & Atene',
+                title: '🧠 Quiz WeRoad & Madrid',
                 content: `
                     <div class="space-y-3">
                         <div class="bg-gray-50 p-3 rounded-lg">
-                            <h4 class="font-medium text-gray-800 mb-2">Testa la tua conoscenza su WeRoad e Atene!</h4>
+                            <h4 class="font-medium text-gray-800 mb-2">Testa la tua conoscenza su WeRoad e Madrid!</h4>
                             <div class="space-y-3 max-h-96 overflow-y-auto">
                                 <div class="bg-white p-3 rounded-lg">
                                     <p class="text-sm font-medium mb-2">1. Quanto costa la cassa comune per questo viaggio?</p>
@@ -623,19 +635,19 @@
                                     </div>
                                 </div>
                                 <div class="bg-white p-3 rounded-lg">
-                                    <p class="text-sm font-medium mb-2">2. Quale dea proteggeva Atene?</p>
+                                    <p class="text-sm font-medium mb-2">2. Quanti chicchi d'uva si mangiano a mezzanotte?</p>
                                     <div class="space-y-1">
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q2" value="a">
-                                            <span>Afrodite</span>
+                                            <span>10 chicchi</span>
                                         </label>
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q2" value="b">
-                                            <span>Atena</span>
+                                            <span>12 chicchi</span>
                                         </label>
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q2" value="c">
-                                            <span>Artemide</span>
+                                            <span>15 chicchi</span>
                                         </label>
                                     </div>
                                 </div>
@@ -657,19 +669,19 @@
                                     </div>
                                 </div>
                                 <div class="bg-white p-3 rounded-lg">
-                                    <p class="text-sm font-medium mb-2">4. Come si chiama il quartiere storico di Atene?</p>
+                                    <p class="text-sm font-medium mb-2">4. Dove si festeggia il Capodanno a Madrid?</p>
                                     <div class="space-y-1">
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q4" value="a">
-                                            <span>Plaka</span>
+                                            <span>Puerta del Sol</span>
                                         </label>
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q4" value="b">
-                                            <span>Monastiraki</span>
+                                            <span>Plaza Mayor</span>
                                         </label>
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q4" value="c">
-                                            <span>Psyrri</span>
+                                            <span>Retiro Park</span>
                                         </label>
                                     </div>
                                 </div>
@@ -691,19 +703,19 @@
                                     </div>
                                 </div>
                                 <div class="bg-white p-3 rounded-lg">
-                                    <p class="text-sm font-medium mb-2">6. Qual è il piatto greco più famoso con carne?</p>
+                                    <p class="text-sm font-medium mb-2">6. Qual è il dolce tipico madrileno?</p>
                                     <div class="space-y-1">
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q6" value="a">
-                                            <span>Moussaka</span>
+                                            <span>Tiramisu</span>
                                         </label>
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q6" value="b">
-                                            <span>Gyros</span>
+                                            <span>Churros con chocolate</span>
                                         </label>
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q6" value="c">
-                                            <span>Souvlaki</span>
+                                            <span>Crème brûlée</span>
                                         </label>
                                     </div>
                                 </div>
@@ -725,19 +737,19 @@
                                     </div>
                                 </div>
                                 <div class="bg-white p-3 rounded-lg">
-                                    <p class="text-sm font-medium mb-2">8. Come si dice "Ciao" in greco?</p>
+                                    <p class="text-sm font-medium mb-2">8. Come si dice "Buon Anno" in spagnolo?</p>
                                     <div class="space-y-1">
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q8" value="a">
-                                            <span>Yasou</span>
+                                            <span>¡Feliz Año Nuevo!</span>
                                         </label>
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q8" value="b">
-                                            <span>Kalimera</span>
+                                            <span>¡Feliz Navidad!</span>
                                         </label>
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q8" value="c">
-                                            <span>Efharisto</span>
+                                            <span>¡Buena suerte!</span>
                                         </label>
                                     </div>
                                 </div>
@@ -759,19 +771,19 @@
                                     </div>
                                 </div>
                                 <div class="bg-white p-3 rounded-lg">
-                                    <p class="text-sm font-medium mb-2">10. Qual è la bevanda alcolica greca più famosa?</p>
+                                    <p class="text-sm font-medium mb-2">10. Qual è la bevanda tipica spagnola?</p>
                                     <div class="space-y-1">
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q10" value="a">
-                                            <span>Ouzo</span>
+                                            <span>Sangria</span>
                                         </label>
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q10" value="b">
-                                            <span>Retsina</span>
+                                            <span>Mojito</span>
                                         </label>
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q10" value="c">
-                                            <span>Metaxa</span>
+                                            <span>Aperol</span>
                                         </label>
                                     </div>
                                 </div>
@@ -793,58 +805,58 @@
                                     </div>
                                 </div>
                                 <div class="bg-white p-3 rounded-lg">
-                                    <p class="text-sm font-medium mb-2">12. Come si dice "Grazie" in greco?</p>
+                                    <p class="text-sm font-medium mb-2">12. Come si dice "Grazie" in spagnolo?</p>
                                     <div class="space-y-1">
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q12" value="a">
-                                            <span>Yasou</span>
+                                            <span>Hola</span>
                                         </label>
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q12" value="b">
-                                            <span>Efharisto</span>
+                                            <span>Gracias</span>
                                         </label>
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q12" value="c">
-                                            <span>Parakalo</span>
+                                            <span>Por favor</span>
                                         </label>
                                     </div>
                                 </div>
                                 <div class="bg-white p-3 rounded-lg">
-                                    <p class="text-sm font-medium mb-2">13. Che temperatura ci aspettiamo ad Atene a novembre?</p>
+                                    <p class="text-sm font-medium mb-2">13. Che temperatura ci aspettiamo a Madrid a dicembre?</p>
                                     <div class="space-y-1">
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q13" value="a">
-                                            <span>18-22°C di giorno</span>
+                                            <span>5-10°C di giorno</span>
                                         </label>
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q13" value="b">
-                                            <span>25-30°C di giorno</span>
+                                            <span>15-20°C di giorno</span>
                                         </label>
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q13" value="c">
-                                            <span>10-15°C di giorno</span>
+                                            <span>20-25°C di giorno</span>
                                         </label>
                                     </div>
                                 </div>
                                 <div class="bg-white p-3 rounded-lg">
-                                    <p class="text-sm font-medium mb-2">14. Cosa NON dovresti mai fare in Grecia?</p>
+                                    <p class="text-sm font-medium mb-2">14. Qual è il museo più famoso di Madrid?</p>
                                     <div class="space-y-1">
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q14" value="a">
-                                            <span>Fare il gesto "OK" con le dita (è offensivo!)</span>
+                                            <span>Museo del Prado</span>
                                         </label>
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q14" value="b">
-                                            <span>Mangiare con le mani</span>
+                                            <span>Louvre</span>
                                         </label>
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q14" value="c">
-                                            <span>Parlare ad alta voce</span>
+                                            <span>British Museum</span>
                                         </label>
                                     </div>
                                 </div>
                                 <div class="bg-white p-3 rounded-lg">
-                                    <p class="text-sm font-medium mb-2">15. Che valuta si usa in Grecia?</p>
+                                    <p class="text-sm font-medium mb-2">15. Che valuta si usa in Spagna?</p>
                                     <div class="space-y-1">
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q15" value="a">
@@ -852,7 +864,7 @@
                                         </label>
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q15" value="b">
-                                            <span>Dracma</span>
+                                            <span>Peseta</span>
                                         </label>
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q15" value="c">
@@ -861,172 +873,172 @@
                                     </div>
                                 </div>
                                 <div class="bg-white p-3 rounded-lg">
-                                    <p class="text-sm font-medium mb-2">16. In che anno fu costruito il Partenone?</p>
+                                    <p class="text-sm font-medium mb-2">16. Qual è il parco più famoso di Madrid?</p>
                                     <div class="space-y-1">
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q16" value="a">
-                                            <span>447-432 a.C.</span>
+                                            <span>Parco del Retiro</span>
                                         </label>
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q16" value="b">
-                                            <span>500-485 a.C.</span>
+                                            <span>Hyde Park</span>
                                         </label>
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q16" value="c">
-                                            <span>400-385 a.C.</span>
+                                            <span>Central Park</span>
                                         </label>
                                     </div>
                                 </div>
                                 <div class="bg-white p-3 rounded-lg">
-                                    <p class="text-sm font-medium mb-2">17. Qual è il nome del tempio principale dell'Acropoli?</p>
+                                    <p class="text-sm font-medium mb-2">17. Qual è la strada dello shopping più famosa?</p>
                                     <div class="space-y-1">
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q17" value="a">
-                                            <span>Partenone</span>
+                                            <span>Gran Via</span>
                                         </label>
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q17" value="b">
-                                            <span>Eretteo</span>
+                                            <span>Oxford Street</span>
                                         </label>
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q17" value="c">
-                                            <span>Tempio di Zeus</span>
+                                            <span>Champs-Élysées</span>
                                         </label>
                                     </div>
                                 </div>
                                 <div class="bg-white p-3 rounded-lg">
-                                    <p class="text-sm font-medium mb-2">18. Come si dice "Buongiorno" in greco?</p>
+                                    <p class="text-sm font-medium mb-2">18. Come si dice "Per favore" in spagnolo?</p>
                                     <div class="space-y-1">
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q18" value="a">
-                                            <span>Yasou</span>
+                                            <span>Gracias</span>
                                         </label>
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q18" value="b">
-                                            <span>Kalimera</span>
+                                            <span>Por favor</span>
                                         </label>
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q18" value="c">
-                                            <span>Kalispera</span>
+                                            <span>De nada</span>
                                         </label>
                                     </div>
                                 </div>
                                 <div class="bg-white p-3 rounded-lg">
-                                    <p class="text-sm font-medium mb-2">19. Qual è il dolce greco più famoso?</p>
+                                    <p class="text-sm font-medium mb-2">19. Qual è il piatto tipico di tapas?</p>
                                     <div class="space-y-1">
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q19" value="a">
-                                            <span>Baklava</span>
+                                            <span>Patatas bravas</span>
                                         </label>
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q19" value="b">
-                                            <span>Galaktoboureko</span>
+                                            <span>Sushi</span>
                                         </label>
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q19" value="c">
-                                            <span>Loukoumades</span>
+                                            <span>Pasta carbonara</span>
                                         </label>
                                     </div>
                                 </div>
                                 <div class="bg-white p-3 rounded-lg">
-                                    <p class="text-sm font-medium mb-2">20. Qual è il formaggio greco più famoso?</p>
+                                    <p class="text-sm font-medium mb-2">20. Qual è il prosciutto spagnolo più famoso?</p>
                                     <div class="space-y-1">
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q20" value="a">
-                                            <span>Feta</span>
+                                            <span>Jamón ibérico</span>
                                         </label>
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q20" value="b">
-                                            <span>Kasseri</span>
+                                            <span>Prosciutto di Parma</span>
                                         </label>
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q20" value="c">
-                                            <span>Graviera</span>
+                                            <span>Bacon</span>
                                         </label>
                                     </div>
                                 </div>
                                 <div class="bg-white p-3 rounded-lg">
-                                    <p class="text-sm font-medium mb-2">21. Qual è l'insalata greca tradizionale?</p>
+                                    <p class="text-sm font-medium mb-2">21. Cosa rappresentano i 12 chicchi d'uva?</p>
                                     <div class="space-y-1">
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q21" value="a">
-                                            <span>Horiatiki (Greek Salad)</span>
+                                            <span>I 12 mesi dell'anno</span>
                                         </label>
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q21" value="b">
-                                            <span>Caesar Salad</span>
+                                            <span>I 12 apostoli</span>
                                         </label>
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q21" value="c">
-                                            <span>Caprese</span>
+                                            <span>Le 12 ore</span>
                                         </label>
                                     </div>
                                 </div>
                                 <div class="bg-white p-3 rounded-lg">
-                                    <p class="text-sm font-medium mb-2">22. Come si chiama il monte più alto di Atene?</p>
+                                    <p class="text-sm font-medium mb-2">22. Qual è la squadra di calcio più famosa di Madrid?</p>
                                     <div class="space-y-1">
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q22" value="a">
-                                            <span>Monte Licabetto</span>
+                                            <span>Real Madrid</span>
                                         </label>
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q22" value="b">
-                                            <span>Monte Parnete</span>
+                                            <span>Barcelona</span>
                                         </label>
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q22" value="c">
-                                            <span>Monte Imetto</span>
+                                            <span>Manchester United</span>
                                         </label>
                                     </div>
                                 </div>
                                 <div class="bg-white p-3 rounded-lg">
-                                    <p class="text-sm font-medium mb-2">23. Qual è il porto principale di Atene?</p>
+                                    <p class="text-sm font-medium mb-2">23. Dove si trova la Chocolatería San Ginés?</p>
                                     <div class="space-y-1">
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q23" value="a">
-                                            <span>Pireo</span>
+                                            <span>Centro di Madrid</span>
                                         </label>
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q23" value="b">
-                                            <span>Rafina</span>
+                                            <span>Barcellona</span>
                                         </label>
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q23" value="c">
-                                            <span>Lavrio</span>
+                                            <span>Valencia</span>
                                         </label>
                                     </div>
                                 </div>
                                 <div class="bg-white p-3 rounded-lg">
-                                    <p class="text-sm font-medium mb-2">24. Come si chiama la famosa strada pedonale di Atene?</p>
+                                    <p class="text-sm font-medium mb-2">24. Quale artista ha un museo dedicato a Madrid?</p>
                                     <div class="space-y-1">
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q24" value="a">
-                                            <span>Ermou</span>
+                                            <span>Picasso</span>
                                         </label>
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q24" value="b">
-                                            <span>Panepistimiou</span>
+                                            <span>Van Gogh</span>
                                         </label>
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q24" value="c">
-                                            <span>Stadiou</span>
+                                            <span>Monet</span>
                                         </label>
                                     </div>
                                 </div>
                                 <div class="bg-white p-3 rounded-lg">
-                                    <p class="text-sm font-medium mb-2">25. Qual è il mercato delle pulci più famoso di Atene?</p>
+                                    <p class="text-sm font-medium mb-2">25. Qual è il quartiere più hipster di Madrid?</p>
                                     <div class="space-y-1">
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q25" value="a">
-                                            <span>Monastiraki</span>
+                                            <span>Malasaña</span>
                                         </label>
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q25" value="b">
-                                            <span>Varvakios</span>
+                                            <span>Salamanca</span>
                                         </label>
                                         <label class="flex items-center space-x-2 text-sm">
                                             <input type="radio" name="q25" value="c">
-                                            <span>Kapani</span>
+                                            <span>Chamberí</span>
                                         </label>
                                     </div>
                                 </div>
@@ -1047,26 +1059,26 @@
                             <h4 class="font-medium text-gray-800 mb-2">Numeri di Emergenza</h4>
                             <ul class="text-sm space-y-1 text-gray-600">
                                 <li><strong>Emergenze generali:</strong> 112</li>
-                                <li><strong>Polizia:</strong> 100</li>
-                                <li><strong>Vigili del Fuoco:</strong> 199</li>
-                                <li><strong>Ambulanza:</strong> 166</li>
-                                <li><strong>Polizia Turistica:</strong> +30 210 920 0724</li>
+                                <li><strong>Polizia:</strong> 091</li>
+                                <li><strong>Vigili del Fuoco:</strong> 080</li>
+                                <li><strong>Ambulanza:</strong> 061</li>
+                                <li><strong>Polizia Turistica:</strong> +34 915 48 85 37</li>
                             </ul>
                         </div>
                         <div class="bg-gray-50 p-3 rounded-lg">
                             <h4 class="font-medium text-gray-800 mb-2">Consolato Italiano</h4>
                             <ul class="text-sm space-y-1 text-gray-600">
-                                <li><strong>Indirizzo:</strong> Sekeri 2, Atene</li>
-                                <li><strong>Tel:</strong> +30 210 361 7260</li>
-                                <li><strong>Emergenze:</strong> +30 697 739 4596</li>
+                                <li><strong>Indirizzo:</strong> Calle Lagasca 98, Madrid</li>
+                                <li><strong>Tel:</strong> +34 915 76 83 40</li>
+                                <li><strong>Emergenze:</strong> +34 616 68 79 51</li>
                             </ul>
                         </div>
                         <div class="bg-gray-50 p-3 rounded-lg">
                             <h4 class="font-medium text-gray-800 mb-2">Farmacie & Ospedali</h4>
                             <ul class="text-sm space-y-1 text-gray-600">
-                                <li><strong>Farmacia 24h:</strong> Korai 44</li>
-                                <li><strong>Ospedale Evangelismos:</strong> +30 213 204 1000</li>
-                                <li><strong>Numero farmacie di turno:</strong> 14944</li>
+                                <li><strong>Farmacia 24h:</strong> Gran Via 46</li>
+                                <li><strong>Ospedale La Paz:</strong> +34 917 27 70 00</li>
+                                <li><strong>Farmacie di turno:</strong> www.cofm.es</li>
                             </ul>
                         </div>
                     </div>
@@ -1089,66 +1101,66 @@
                         </div>
                         
                         <div class="bg-gray-50 p-3 rounded-lg">
-                            <h4 class="font-medium text-gray-800 mb-2">🇬🇷 Domande su Atene</h4>
+                            <h4 class="font-medium text-gray-800 mb-2">🇪🇸 Domande su Madrid</h4>
                         </div>
                         <div class="border-l-4 border-gray-300 pl-3">
-                            <h4 class="font-medium mb-1">Che tempo farà a novembre?</h4>
-                            <p class="text-sm text-gray-600">Temperature miti (18-22°C di giorno, 15-18°C di sera). Porta una giacca leggera per la sera e scarpe comode per camminare.</p>
+                            <h4 class="font-medium mb-1">Che tempo farà a Capodanno?</h4>
+                            <p class="text-sm text-gray-600">Freddo! (5-10°C di giorno, 0-5°C di notte). Porta cappotto pesante, sciarpa e guanti. La sera di Capodanno può essere gelida!</p>
+                        </div>
+                        <div class="border-l-4 border-gray-300 pl-3">
+                            <h4 class="font-medium mb-1">Come funziona la tradizione dei 12 chicchi?</h4>
+                            <p class="text-sm text-gray-600">A mezzanotte, mangia 1 chicco d'uva per ogni rintocco dell'orologio in Puerta del Sol. Ogni chicco porta fortuna per un mese del nuovo anno!</p>
                         </div>
                         <div class="border-l-4 border-gray-300 pl-3">
                             <h4 class="font-medium mb-1">Che valuta si usa?</h4>
-                            <p class="text-sm text-gray-600">Euro (€). Carte di credito accettate ovunque, ma porta sempre contanti per piccoli acquisti e mercatini.</p>
-                        </div>
-                        <div class="border-l-4 border-gray-300 pl-3">
-                            <h4 class="font-medium mb-1">Serve il passaporto?</h4>
-                            <p class="text-sm text-gray-600">Carta d'identità valida per l'espatrio è sufficiente. Porta anche la tessera sanitaria europea (TEAM) per eventuali emergenze mediche.</p>
+                            <p class="text-sm text-gray-600">Euro (€). Carte accettate ovunque, ma porta contanti per tapas bar e mercatini. ATM disponibili in tutta la città.</p>
                         </div>
                         <div class="border-l-4 border-gray-300 pl-3">
                             <h4 class="font-medium mb-1">Quanto costa mediamente un pasto?</h4>
-                            <p class="text-sm text-gray-600">Taverna tradizionale: 15-20€, ristorante turistico: 20-30€, street food (gyros): 3-5€, caffè: 2-3€.</p>
+                            <p class="text-sm text-gray-600">Tapas bar: 10-15€, ristorante medio: 20-30€, menù del día: 12-15€. Attenzione: Capodanno costa di più!</p>
                         </div>
                         <div class="border-l-4 border-gray-300 pl-3">
-                            <h4 class="font-medium mb-1">Come muoversi ad Atene?</h4>
-                            <p class="text-sm text-gray-600">Metro efficiente (biglietto 1,20€), taxi economici, centro storico visitabile a piedi. Scarica l'app "Athens Transport" per orari e mappe.</p>
+                            <h4 class="font-medium mb-1">Come muoversi a Madrid?</h4>
+                            <p class="text-sm text-gray-600">Metro efficientissimo (biglietto 1,50-2€), centro storico a piedi. La notte di Capodanno metro aperto tutta notte GRATIS!</p>
                         </div>
                         <div class="border-l-4 border-gray-300 pl-3">
                             <h4 class="font-medium mb-1">Cosa comprare come souvenir?</h4>
-                            <p class="text-sm text-gray-600">Olio d'oliva, miele greco, ceramiche, gioielli, spugne naturali, ouzo. Mercatino delle pulci di Monastiraki per oggetti vintage!</p>
+                            <p class="text-sm text-gray-600">Jamón ibérico, turron, ventaglio spagnolo, prodotti Real Madrid/Atlético, ceramiche. El Rastro (mercato domenicale) per vintage!</p>
                         </div>
                         <div class="border-l-4 border-gray-300 pl-3">
-                            <h4 class="font-medium mb-1">È sicura Atene?</h4>
-                            <p class="text-sm text-gray-600">Molto sicura per i turisti. Attenzione ai borseggiatori in metro e zone affollate. Evita Omonia di notte. Il centro storico è sicurissimo.</p>
+                            <h4 class="font-medium mb-1">È sicura Madrid?</h4>
+                            <p class="text-sm text-gray-600">Molto sicura. Attenzione ai borseggiatori in metro e Puerta del Sol, specialmente a Capodanno con la folla. Il centro è sicurissimo.</p>
                         </div>
                         <div class="border-l-4 border-gray-300 pl-3">
                             <h4 class="font-medium mb-1">Parlano inglese?</h4>
-                            <p class="text-sm text-gray-600">Nei luoghi turistici sì. Impara: "Yasou" (ciao), "Efharisto" (grazie), "Parakalo" (prego). I greci apprezzano molto chi prova a parlare greco!</p>
+                            <p class="text-sm text-gray-600">Nei luoghi turistici sì. Impara: "Hola" (ciao), "Gracias" (grazie), "¡Feliz Año Nuevo!" (Buon Anno). Gli spagnoli apprezzano molto!</p>
                         </div>
                     </div>
                 `
             },
             'meteo': {
-                title: '🌤️ Meteo Weekend Atene',
+                title: '🌤️ Meteo Weekend Madrid',
                 content: `
                     <div class="space-y-3">
                         <div class="bg-gray-50 p-3 rounded-lg">
-                            <h4 class="font-medium text-gray-800 mb-3">Previsioni 14-16 Novembre</h4>
+                            <h4 class="font-medium text-gray-800 mb-3">Previsioni 30 Dic - 1 Gen</h4>
                             <div class="grid grid-cols-3 gap-3 mb-3">
                                 <div class="bg-white p-3 rounded-lg text-center border">
-                                    <p class="text-xs text-gray-500 mb-1">Ven 14</p>
-                                    <div class="text-2xl mb-1">☀️</div>
-                                    <p class="text-sm font-medium">22°C</p>
+                                    <p class="text-xs text-gray-500 mb-1">Lun 30</p>
+                                    <div class="text-2xl mb-1">🌤️</div>
+                                    <p class="text-sm font-medium">10°C</p>
                                     <p class="text-xs text-gray-500">Soleggiato</p>
                                 </div>
                                 <div class="bg-white p-3 rounded-lg text-center border">
-                                    <p class="text-xs text-gray-500 mb-1">Sab 15</p>
-                                    <div class="text-2xl mb-1">⛅</div>
-                                    <p class="text-sm font-medium">20°C</p>
-                                    <p class="text-xs text-gray-500">Parz. nuvoloso</p>
+                                    <p class="text-xs text-gray-500 mb-1">Mar 31</p>
+                                    <div class="text-2xl mb-1">❄️</div>
+                                    <p class="text-sm font-medium">8°C</p>
+                                    <p class="text-xs text-gray-500">Freddo</p>
                                 </div>
                                 <div class="bg-white p-3 rounded-lg text-center border">
-                                    <p class="text-xs text-gray-500 mb-1">Dom 16</p>
-                                    <div class="text-2xl mb-1">🌤️</div>
-                                    <p class="text-sm font-medium">23°C</p>
+                                    <p class="text-xs text-gray-500 mb-1">Mer 1</p>
+                                    <div class="text-2xl mb-1">☀️</div>
+                                    <p class="text-sm font-medium">9°C</p>
                                     <p class="text-xs text-gray-500">Sereno</p>
                                 </div>
                             </div>
@@ -1157,18 +1169,18 @@
                         <div class="bg-blue-50 p-3 rounded-lg">
                             <h4 class="font-medium text-gray-800 mb-2">📋 Consigli Abbigliamento</h4>
                             <ul class="text-sm space-y-1 text-gray-600">
-                                <li>☀️ <strong>Giorno:</strong> T-shirt o maglia leggera (20-22°C)</li>
-                                <li>🌙 <strong>Sera:</strong> Giacca o felpa (15-18°C)</li>
-                                <li>👟 <strong>Scarpe:</strong> Comode da camminata (molto importante!)</li>
-                                <li>🕶️ <strong>Accessori:</strong> Occhiali da sole e cappello</li>
-                                <li>☂️ <strong>Precauzione:</strong> Ombrello pieghevole (per sicurezza)</li>
+                                <li>❄️ <strong>Giorno:</strong> Cappotto pesante, maglione (5-10°C)</li>
+                                <li>🌙 <strong>Sera:</strong> Cappotto + sciarpa + guanti (0-5°C)</li>
+                                <li>👟 <strong>Scarpe:</strong> Comode e chiuse, NO sandali!</li>
+                                <li>🧣 <strong>Accessori:</strong> Sciarpa, cappello, guanti ESSENZIALI</li>
+                                <li>🎉 <strong>Capodanno:</strong> Vestiti caldi ma eleganti!</li>
                             </ul>
                         </div>
 
                         <div class="bg-gray-50 p-3 rounded-lg text-center">
                             <h4 class="font-medium text-gray-800 mb-2">🌍 Previsioni Dettagliate</h4>
                             <p class="text-sm text-gray-600 mb-3">Per previsioni aggiornate e dettagliate:</p>
-                            <a href="https://weather.com/weather/tenday/l/Athens+Greece" target="_blank" rel="noopener noreferrer" class="inline-block bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors text-sm">
+                            <a href="https://weather.com/weather/tenday/l/Madrid+Spain" target="_blank" rel="noopener noreferrer" class="inline-block bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors text-sm">
                                 Apri Weather.com
                             </a>
                         </div>
@@ -1181,7 +1193,7 @@
                     <div class="space-y-3">
                         <div class="bg-gradient-to-r from-blue-50 to-purple-50 p-3 rounded-lg">
                             <h4 class="font-medium text-gray-800 mb-2">💬 Aiutami a Organizzare il Viaggio Perfetto!</h4>
-                            <p class="text-sm text-gray-700 mb-3">Compila questi form per aiutarmi a personalizzare al meglio la nostra esperienza ad Atene. Più informazioni mi dai, più riuscirò a rendere questo weekend indimenticabile per tutti! 🌟</p>
+                            <p class="text-sm text-gray-700 mb-3">Compila questi form per aiutarmi a personalizzare al meglio la nostra esperienza a Madrid. Più informazioni mi dai, più riuscirò a rendere questo weekend indimenticabile per tutti! 🌟</p>
                         </div>
 
                         <div class="space-y-3">
@@ -1247,7 +1259,7 @@
                         <div class="bg-gray-50 p-3 rounded-lg">
                             <h4 class="font-medium text-gray-800 mb-2">🤔 Prima volta con WeRoad?</h4>
                             <p class="text-sm text-gray-700 mb-3">Allora ti sarà utile sapere come funziona e cosa aspettarti:</p>
-                            <p class="text-sm text-gray-700 mb-3">Da queste parti ci piace conoscere il luogo, ma anche la gente che ci accompagna, che darà un sapore particolare e unico all'itinerario: ogni viaggio è diverso, ma anche ogni gruppo lo è! 🌍💬 Anche il coordinatore è uno di voi, un compagno di viaggio. Ben lontano dall'essere una guida ad Atene, sono tanto gasata quanto voi, con la differenza che WeRoad mi fornisce tutti gli strumenti per farvi passare un weekend indimenticabile e al tempo stesso farvi dimenticare di tutto il resto. 🚶‍♀️🎉</p>
+                            <p class="text-sm text-gray-700 mb-3">Da queste parti ci piace conoscere il luogo, ma anche la gente che ci accompagna, che darà un sapore particolare e unico all'itinerario: ogni viaggio è diverso, ma anche ogni gruppo lo è! 🌍💬 Anche il coordinatore è uno di voi, un compagno di viaggio. Ben lontano dall'essere una guida a Madrid, sono tanto gasata quanto voi, con la differenza che WeRoad mi fornisce tutti gli strumenti per farvi passare un weekend indimenticabile e al tempo stesso farvi dimenticare di tutto il resto. 🚶‍♀️🎉</p>
                             <p class="text-sm text-gray-700"><strong>Questo è lo spirito WeRoad, ma se hai ancora domande... sai dove trovarmi! 👋💌</strong></p>
                         </div>
 
@@ -1274,29 +1286,30 @@
                         </div>
 
                         <div class="bg-gray-50 p-3 rounded-lg">
-                            <h4 class="font-medium text-gray-800 mb-2">🏛️ Atene Weekend Edition</h4>
-                            <p class="text-sm text-gray-700 mb-3">Un weekend alla scoperta della "Culla della Civiltà" 🏛️. Dalle antiche rovine ai quartieri moderni 🌆, dalla cucina tradizionale 🥙 alla vita notturna vibrante 🌙.</p>
+                            <h4 class="font-medium text-gray-800 mb-2">🎉 Madrid Capodanno Edition</h4>
+                            <p class="text-sm text-gray-700 mb-3">Un Capodanno indimenticabile nella capitale spagnola! 🇪🇸 Arte, tapas, flamenco e i 12 rintocchi più famosi del mondo in Puerta del Sol! 🍇🎊</p>
                         </div>
 
                         <div class="bg-gray-50 p-3 rounded-lg">
                             <h4 class="font-medium text-gray-800 mb-2">✨ Highlights</h4>
                             <ul class="text-sm space-y-1 text-gray-600">
-                                <li>🏛️ Acropoli e Partenone patrimonio UNESCO</li>
-                                <li>🏺 Museo Archeologico Nazionale</li>
-                                <li>🛍️ Passeggiata nel quartiere Plaka</li>
-                                <li>🌅 Tramonto dal Monte Licabetto</li>
-                                <li>🥙 Degustazione street food greco</li>
-                                <li>🍷 Aperitivo con vista sull'Acropoli</li>
+                                <li>🎉 Capodanno in Puerta del Sol con i 12 chicchi d'uva</li>
+                                <li>🖼️ Museo del Prado - capolavori di Velázquez e Goya</li>
+                                <li>🏰 Palazzo Reale di Madrid</li>
+                                <li>🍫 Churros con chocolate da San Ginés</li>
+                                <li>����� Tour delle tapas nei quartieri tipici</li>
+                                <li>🌳 Parco del Retiro e Palacio de Cristal</li>
                             </ul>
                         </div>
 
                         <div class="bg-gray-50 p-3 rounded-lg">
                             <h4 class="font-medium text-gray-800 mb-2">🎯 Esperienze</h4>
                             <ul class="text-sm space-y-1 text-gray-600">
-                                <li>🍛 Cucina greca autentica</li>
-                                <li>🏛️ Storia e mitologia antica</li>
-                                <li>🛍️ Shopping nei mercatini locali</li>
-                                <li>🎭 Cultura e tradizioni elleniche</li>
+                                <li>🥘 Tapas e cucina madrilena autentica</li>
+                                <li>🎨 Arte e cultura spagnola</li>
+                                <li>🛍️ Shopping sulla Gran Via</li>
+                                <li>💃 Vita notturna e festa fino all'alba</li>
+                                <li>🍇 Tradizioni spagnole di Capodanno</li>
                             </ul>
                         </div>
 
@@ -1358,36 +1371,36 @@
         }
 
         function checkQuiz() {
-            // Risposte corrette per 25 domande (mischiate WeRoad e Atene)
+            // Risposte corrette per 25 domande (mischiate WeRoad e Madrid)
             const answers = ['b', 'b', 'a', 'a', 'a', 'b', 'a', 'a', 'a', 'a', 'b', 'b', 'a', 'a', 'a', 'a', 'a', 'b', 'a', 'a', 'a', 'a', 'a', 'a', 'a'];
             
             // Commenti per ogni risposta corretta
             const comments = [
-                '💰 Esatto! 150€ è l\'importo della cassa comune per questo weekend ad Atene.',
-                '🏛️ Perfetto! Atena era la dea della saggezza e protettrice della città di Atene.',
+                '💰 Esatto! 150€ è l\'importo della cassa comune per questo Capodanno a Madrid.',
+                '🍇 Perfetto! Si mangiano 12 chicchi d\'uva, uno per ogni rintocco di mezzanotte!',
                 '👥 Giusto! Il coordinatore WeRoad è un compagno di viaggio, non una guida tradizionale.',
-                '🏘️ Corretto! Plaka è il quartiere storico più famoso di Atene, ai piedi dell\'Acropoli.',
+                '🎉 Corretto! Puerta del Sol è il luogo iconico dove tutta Madrid festeggia Capodanno!',
                 '✅ Esatto! I viaggi WeRoad hanno massimo 15 partecipanti per mantenere l\'atmosfera intima.',
-                '🥙 Perfetto! Il gyros è il piatto greco più iconico con carne (agnello o maiale).',
-                '👩‍🦱 Giusto! Sabrina è la vostra coordinatrice per questo weekend ad Atene.',
-                '👋 Corretto! "Yasou" (Γεια σου) significa sia "ciao" che "salve" in greco.',
-                '🌍 Esatto! Questo è un Weekend WeRoad, perfetto per scoprire Atene in 3 giorni.',
-                '🥃 Perfetto! L\'ouzo è il liquore nazionale greco, aromatizzato all\'anice.',
-                '🍽️ Giusto! I pasti individuali NON sono inclusi nella cassa comune.',
-                '🙏 Corretto! "Efharisto" (Ευχαριστώ) significa "grazie" in greco.',
-                '🌡️ Esatto! Novembre ad Atene è mite: 18-22°C di giorno, perfetto per visitare!',
-                '🚫 Corretto! Il gesto "OK" con le dita è considerato molto offensivo in Grecia!',
-                '💶 Giusto! La Grecia usa l\'Euro dal 2001, quando ha sostituito la dracma.',
-                '🏛️ Perfetto! Il Partenone fu costruito tra il 447 e il 432 a.C. sotto Pericle.',
-                '⚱️ Esatto! Il Partenone è il tempio principale dell\'Acropoli, dedicato ad Atena.',
-                '☀️ Corretto! "Kalimera" (Καλημέρα) significa "buongiorno" in greco.',
-                '🍯 Perfetto! Il baklava è il dolce greco più famoso, con pasta fillo e miele.',
-                '🧀 Giusto! La feta è il formaggio greco più conosciuto al mondo, DOP dal 2002.',
-                '🥗 Esatto! L\'horiatiki è l\'autentica insalata greca (senza lattuga!).',
-                '⛰️ Corretto! Il Monte Licabetto (277m) offre la vista migliore su Atene.',
-                '⚓ Perfetto! Il Pireo è il porto principale di Atene e della Grecia.',
-                '🛍️ Giusto! Via Ermou è la principale strada pedonale per lo shopping.',
-                '🏺 Esatto! Monastiraki è famoso per il suo mercato delle pulci domenicale.'
+                '🍫 Perfetto! Churros con chocolate è il dolce tipico madrileno, specialmente da San Ginés!',
+                '👩‍🦱 Giusto! Sabrina è la vostra coordinatrice per questo Capodanno a Madrid.',
+                '🎊 Corretto! "¡Feliz Año Nuevo!" significa "Buon Anno" in spagnolo.',
+                '🌍 Esatto! Questo è un Weekend WeRoad, perfetto per festeggiare Capodanno a Madrid!',
+                '🍷 Perfetto! La sangria è la bevanda spagnola più famosa, a base di vino e frutta.',
+                '��️ Giusto! I pasti individuali NON sono inclusi nella cassa comune.',
+                '���� Corretto! "Gracias" significa "grazie" in spagnolo.',
+                '🌡️ Esatto! Dicembre a Madrid è freddo: 5-10°C di giorno, porta il cappotto!',
+                '🖼️ Perfetto! Il Museo del Prado è uno dei musei d\'arte più importanti al mondo.',
+                '💶 Giusto! La Spagna usa l\'Euro dal 2002, quando ha sostituito la peseta.',
+                '🌳 Corretto! Il Parco del Retiro è il polmone verde di Madrid, perfetto per passeggiate.',
+                '🛍️ Esatto! La Gran Via è la strada dello shopping e dell\'intrattenimento di Madrid.',
+                '🙏 Perfetto! "Por favor" significa "per favore" in spagnolo.',
+                '🥔 Giusto! Le patatas bravas sono le tapas più iconiche, con salsa piccante.',
+                '🥓 Corretto! Il jamón ibérico è il prosciutto spagnolo pregiato, famoso in tutto il mondo.',
+                '🍇 Perfetto! Ogni chicco rappresenta un mese dell\'anno per portare fortuna!',
+                '⚽ Esatto! Il Real Madrid è una delle squadre di calcio più titolate al mondo.',
+                '🍫 Giusto! San Ginés è nel centro di Madrid, aperto dal 1894, aperto 24/7!',
+                '🎨 Corretto! Picasso ha un museo importante a Madrid, oltre a quello di Barcellona.',
+                '🎨 Perfetto! Malasaña è il quartiere più alternativo e trendy di Madrid.'
             ];
             
             let score = 0;
@@ -1407,15 +1420,15 @@
             }
 
             if (score >= 23) {
-                result = '🎉 Incredibile! ' + score + '/25 - Sei un vero esperto WeRoad e della Grecia!';
+                result = '🎉 Incredibile! ' + score + '/25 - Sei un vero esperto WeRoad e di Madrid!';
             } else if (score >= 20) {
-                result = '👏 Ottimo! ' + score + '/25 - Conosci molto bene WeRoad e Atene!';
+                result = '👏 Ottimo! ' + score + '/25 - Conosci molto bene WeRoad e Madrid!';
             } else if (score >= 17) {
                 result = '👍 Bene! ' + score + '/25 - Hai una buona conoscenza di base!';
             } else if (score >= 12) {
                 result = '📖 ' + score + '/25 - Studia un po\' di più prima del viaggio!';
             } else {
-                result = '📚 ' + score + '/25 - Hai bisogno di ripassare WeRoad e la storia greca!';
+                result = '📚 ' + score + '/25 - Hai bisogno di ripassare WeRoad e Madrid!';
             }
 
             document.getElementById('quiz-result').innerHTML = `
@@ -1435,5 +1448,5 @@
             }
         });
     </script>
- <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'99c515714567ed57',t:'MTc2Mjc3MjgyMS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9a7b9189827bed50',t:'MTc2NDY4NjMxMi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
